@@ -1,0 +1,24 @@
+rules:
+  - id: dresstrack-parcel-read-without-visibleto
+    languages: [csharp]
+    severity: ERROR
+    message: >-
+      Parcel read in an endpoint bypasses ParcelAccess.VisibleTo (D-01, SR-01, T-01).
+      Read parcels as Db.Parcels[.AsNoTracking()].VisibleTo(user) before filtering by id.
+    metadata:
+      design-decision: D-01
+      requirement: SR-01
+      threat: T-01
+    patterns:
+      - pattern-inside: |
+          public static class $CLASS { ... }
+      - metavariable-regex:
+          metavariable: $CLASS
+          regex: (Endpoints|Responses)$
+      - pattern-either:
+          - pattern: $DB.Parcels.$METHOD(...)
+          - pattern: $DB.Parcels.AsNoTracking().$METHOD(...)
+      - metavariable-regex:
+          metavariable: $METHOD
+          regex: ^(Where|Select|Single|SingleAsync|SingleOrDefault|SingleOrDefaultAsync|First|FirstAsync|FirstOrDefault|FirstOrDefaultAsync|Find|FindAsync|ToList|ToListAsync|Any|AnyAsync|Include|OrderBy|OrderByDescending)$
+      - pattern-not-inside: $DB.Parcels.Where(...).ExecuteUpdateAsync(...)

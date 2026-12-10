@@ -1,0 +1,13 @@
+diff --git a/app/src/DressTrack.Api/Domain/ParcelTransitions.cs b/app/src/DressTrack.Api/Domain/ParcelTransitions.cs
+index f2a66c5..5aa4e1a 100644
+--- a/app/src/DressTrack.Api/Domain/ParcelTransitions.cs
++++ b/app/src/DressTrack.Api/Domain/ParcelTransitions.cs
+@@ -16,7 +16,7 @@ public sealed record Transition(
+ {
+     public static Transition Issue(Guid parcelId, DateTimeOffset? arrivedAt, Guid operatorId) =>
+         new(parcelId, ParcelStatus.AwaitingPickup, ParcelStatus.Issued, operatorId,
+-            ConditionAt: appliedAt => p => p.StorageDeadline > appliedAt
++            ConditionAt: appliedAt => p => true
+                 && p.FailedPickupAttempts < Parcel.MaxFailedPickupAttempts
+                 && p.ArrivedAt == arrivedAt);
+ 

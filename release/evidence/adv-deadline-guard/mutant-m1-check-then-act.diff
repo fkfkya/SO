@@ -1,0 +1,18 @@
+--- /Users/tufyak/Desktop/Software/app/src/DressTrack.Api/Domain/ParcelTransitions.cs	2026-12-10 19:13:28
++++ src/DressTrack.Api/Domain/ParcelTransitions.cs	2026-12-10 19:22:30
+@@ -20,7 +20,14 @@
+     {
+         await using var dbTransaction = await db.Database.BeginTransactionAsync(ct);
+ 
+-        var target = db.Parcels.Where(p => p.Id == transition.ParcelId && p.Status == transition.From);
++        var currentStatus = await db.Parcels.AsNoTracking()
++            .Where(p => p.Id == transition.ParcelId).Select(p => p.Status).SingleOrDefaultAsync(ct);
++        if (currentStatus != transition.From)
++        {
++            await dbTransaction.RollbackAsync(ct);
++            return false;
++        }
++        var target = db.Parcels.Where(p => p.Id == transition.ParcelId);
+         if (transition.Condition is not null)
+         {
+             target = target.Where(transition.Condition);

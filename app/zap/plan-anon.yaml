@@ -1,0 +1,55 @@
+env:
+  contexts:
+    - name: dresstrack
+      urls:
+        - http://api:8080
+      includePaths:
+        - 'http://api:8080/(health|auth/login|parcels.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+jobs:
+  - type: openapi
+    parameters:
+      apiFile: /zap/wrk/openapi.yaml
+      targetUrl: http://api:8080
+      context: dresstrack
+  - type: requestor
+    requests:
+      - name: anon-health
+        url: http://api:8080/health
+        method: GET
+        responseCode: 200
+      - name: anon-parcels-denied
+        url: http://api:8080/parcels
+        method: GET
+        responseCode: 401
+      - name: anon-parcel-card-denied
+        url: http://api:8080/parcels/${FOREIGN_PARCEL_ID}
+        method: GET
+        responseCode: 401
+      - name: anon-login-wrong-password
+        url: http://api:8080/auth/login
+        method: POST
+        headers:
+          - 'Content-Type: application/json'
+        data: '{"login":"zap-unknown-user","password":"not-a-real-password"}'
+        responseCode: 401
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: anon.json
+      reportTitle: DressTrack anonymous DAST
+      displayReport: false
+  - type: report
+    parameters:
+      template: traditional-md
+      reportDir: /zap/wrk/reports
+      reportFile: anon.md
+      reportTitle: DressTrack anonymous DAST
+      displayReport: false

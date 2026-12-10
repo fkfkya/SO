@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:17-alpine
+    image: postgres:17-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0
     environment:
       POSTGRES_DB: dresstrack
       POSTGRES_USER: dresstrack
@@ -9,11 +9,73 @@ services:
       - "127.0.0.1:55432:5432"
     volumes:
       - dresstrack-db:/var/lib/postgresql/data
+    networks:
+      - backend
+      - edge
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U dresstrack -d dresstrack"]
       interval: 2s
       timeout: 3s
       retries: 15
+
+  api:
+    profiles: [stand]
+    build: .
+    image: dresstrack-api:local
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Default: "Host=db;Port=5432;Database=dresstrack;Username=dresstrack;Password=${POSTGRES_PASSWORD}"
+      Jwt__Key: ${Jwt__Key:?set Jwt__Key in .env}
+      PickupCode__Key: ${PickupCode__Key:?set PickupCode__Key in .env}
+      Seed__Enabled: "true"
+      Seed__Password: ${Seed__Password:?set Seed__Password in .env}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5080:8080"
+    networks:
+      - backend
+      - edge
+
+  zap-anon:
+    profiles: [scan]
+    image: zaproxy/zap-stable:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      FOREIGN_PARCEL_ID: ${FOREIGN_PARCEL_ID:-00000000-0000-0000-0000-000000000001}
+    volumes:
+      - ./zap:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
+    networks:
+      - backend
+
+  zap-auth:
+    profiles: [scan]
+    image: zaproxy/zap-stable:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      ZAP_AUTH_HEADER: Authorization
+      ZAP_AUTH_HEADER_VALUE: "Bearer ${ZAP_TOKEN:-}"
+      ZAP_AUTH_HEADER_SITE: "api:8080"
+      OWN_PARCEL_ID: ${OWN_PARCEL_ID:-00000000-0000-0000-0000-000000000001}
+      FOREIGN_PARCEL_ID: ${FOREIGN_PARCEL_ID:-00000000-0000-0000-0000-000000000001}
+    volumes:
+      - ./zap:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-auth.yaml"]
+    networks:
+      - backend
+
+networks:
+  backend:
+    internal: true
+  edge:
 
 volumes:
   dresstrack-db:

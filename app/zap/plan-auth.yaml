@@ -1,0 +1,56 @@
+env:
+  contexts:
+    - name: dresstrack
+      urls:
+        - http://api:8080
+      includePaths:
+        - 'http://api:8080/(health|auth/login|parcels.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+jobs:
+  - type: openapi
+    parameters:
+      apiFile: /zap/wrk/openapi.yaml
+      targetUrl: http://api:8080
+      context: dresstrack
+  - type: requestor
+    requests:
+      - name: buyer1-parcels-allowed
+        url: http://api:8080/parcels
+        method: GET
+        responseCode: 200
+      - name: buyer1-own-parcel-allowed
+        url: http://api:8080/parcels/${OWN_PARCEL_ID}
+        method: GET
+        responseCode: 200
+      - name: buyer1-own-history-allowed
+        url: http://api:8080/parcels/${OWN_PARCEL_ID}/history
+        method: GET
+        responseCode: 200
+      - name: buyer1-foreign-parcel-hidden
+        url: http://api:8080/parcels/${FOREIGN_PARCEL_ID}
+        method: GET
+        responseCode: 404
+      - name: buyer1-foreign-history-hidden
+        url: http://api:8080/parcels/${FOREIGN_PARCEL_ID}/history
+        method: GET
+        responseCode: 404
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: auth.json
+      reportTitle: DressTrack authenticated DAST (buyer1)
+      displayReport: false
+  - type: report
+    parameters:
+      template: traditional-md
+      reportDir: /zap/wrk/reports
+      reportFile: auth.md
+      reportTitle: DressTrack authenticated DAST (buyer1)
+      displayReport: false

@@ -1,0 +1,87 @@
+openapi: 3.0.3
+info:
+  title: DressTrack API (DAST scope)
+  version: ek3
+  description: Учебный стенд DressTrack. Только изолированная сеть docker compose.
+servers:
+  - url: http://api:8080
+paths:
+  /health:
+    get:
+      operationId: health
+      security: []
+      responses:
+        '200':
+          description: Сервер и база доступны
+  /auth/login:
+    post:
+      operationId: login
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LoginRequest'
+            example:
+              login: zap-unknown-user
+              password: not-a-real-password
+      responses:
+        '200':
+          description: JWT
+        '401':
+          description: Неверная пара логин-пароль или блокировка
+  /parcels:
+    get:
+      operationId: listParcels
+      responses:
+        '200':
+          description: Посылки в границах доступа пользователя
+        '401':
+          description: Нет корректного токена
+  /parcels/{id}:
+    get:
+      operationId: getParcel
+      parameters:
+        - $ref: '#/components/parameters/ParcelId'
+      responses:
+        '200':
+          description: Карточка посылки в представлении роли
+        '404':
+          description: Чужая или несуществующая посылка
+  /parcels/{id}/history:
+    get:
+      operationId: getParcelHistory
+      parameters:
+        - $ref: '#/components/parameters/ParcelId'
+      responses:
+        '200':
+          description: История статусов
+        '404':
+          description: Чужая или несуществующая посылка
+security:
+  - bearerAuth: []
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  parameters:
+    ParcelId:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+        example: 00000000-0000-0000-0000-000000000001
+  schemas:
+    LoginRequest:
+      type: object
+      required: [login, password]
+      additionalProperties: false
+      properties:
+        login:
+          type: string
+        password:
+          type: string
