@@ -17,3 +17,12 @@ public enum ParcelStatus
     ReturnedToSeller,
     Cancelled
 }
+
+public enum ReturnReason
+{
+    WrongSize,
+    Defect,
+    NotAsDescribed,
+    CustomerRefused,
+    StorageExpired
+}

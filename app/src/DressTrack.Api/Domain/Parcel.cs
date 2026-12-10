@@ -3,6 +3,7 @@ namespace DressTrack.Api.Domain;
 public class Parcel
 {
     public static readonly TimeSpan StoragePeriod = TimeSpan.FromDays(7);
+    public const int MaxFailedPickupAttempts = 5;
 
     private Parcel()
     {
@@ -32,8 +33,15 @@ public class Parcel
     public DateTimeOffset CreatedAt { get; private set; }
     public DateTimeOffset? ArrivedAt { get; private set; }
     public DateTimeOffset? StorageDeadline { get; private set; }
+    public int FailedPickupAttempts { get; private set; }
+    public ReturnReason? ReturnReason { get; private set; }
+    public string? ReturnComment { get; private set; }
     public List<ParcelItem> Items { get; private set; } = [];
     public List<ParcelStatusChange> History { get; private set; } = [];
+
+    public bool IsPickupBlocked => FailedPickupAttempts >= MaxFailedPickupAttempts;
+
+    public bool IsStorageExpired(DateTimeOffset now) => StorageDeadline is { } deadline && deadline <= now;
 
     public void Ship(Guid sellerId, DateTimeOffset now)
     {
@@ -76,6 +84,7 @@ public class Parcel
 public class ParcelItem
 {
     public int Id { get; set; }
+    public Guid ParcelId { get; set; }
     public required string Name { get; set; }
     public required string Size { get; set; }
     public int Quantity { get; set; }
@@ -85,6 +94,7 @@ public class ParcelItem
 public class ParcelStatusChange
 {
     public long Id { get; set; }
+    public Guid ParcelId { get; set; }
     public ParcelStatus? FromStatus { get; set; }
     public ParcelStatus ToStatus { get; set; }
     public Guid? ChangedBy { get; set; }

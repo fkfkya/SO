@@ -1,23 +1,40 @@
 using System.Text.Json.Serialization;
+using DressTrack.Api;
 using DressTrack.Api.Auth;
 using DressTrack.Api.Data;
+using DressTrack.Api.Domain;
 using DressTrack.Api.Endpoints;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 
+if (args.Contains(ContainerHealthCheck.Argument))
+{
+    return await ContainerHealthCheck.RunAsync();
+}
+
 var builder = WebApplication.CreateBuilder(args);
+var isDevelopment = builder.Environment.IsDevelopment();
 
 var connectionString = builder.Configuration.GetConnectionString("Default")
     ?? throw new InvalidOperationException("ConnectionStrings:Default must be configured");
-var signingKey = SigningKeyFactory.Create(builder.Configuration["Jwt:Key"],
-    builder.Environment.IsDevelopment());
+var signingKey = new SymmetricSecurityKey(
+    SecretKeyFactory.Create(builder.Configuration["Jwt:Key"], "Jwt:Key", isDevelopment));
+var pickupCodes = new PickupCodes(
+    SecretKeyFactory.Create(builder.Configuration["PickupCode:Key"], "PickupCode:Key", isDevelopment));
 
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddSingleton(signingKey);
+builder.Services.AddSingleton(pickupCodes);
 builder.Services.AddSingleton<TokenIssuer>();
 builder.Services.AddDbContext<AppDbContext>(options => options.UseNpgsql(connectionString));
+builder.Services.AddScoped<ParcelTransitions>();
+builder.Services.AddScoped<StorageExpiry>();
+if (builder.Configuration.GetValue("StorageExpiry:Enabled", true))
+{
+    builder.Services.AddHostedService<StorageExpiryWorker>();
+}
 builder.Services.AddHealthChecks().AddDbContextCheck<AppDbContext>();
 builder.Services.AddProblemDetails();
 builder.Services.Configure<RouteHandlerOptions>(options => options.ThrowOnBadRequest = false);
@@ -25,12 +42,12 @@ builder.Services.Configure<RouteHandlerOptions>(options => options.ThrowOnBadReq
 builder.Services.ConfigureHttpJsonOptions(options =>
 {
     options.SerializerOptions.UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow;
-    options.SerializerOptions.Converters.Add(new JsonStringEnumConverter());
+    options.SerializerOptions.Converters.Add(new JsonStringEnumConverter(allowIntegerValues: false));
 });
 
-builder.Services
-    .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
-    .AddJwtBearer(options =>
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJwtBearer();
+builder.Services.AddOptions<JwtBearerOptions>(JwtBearerDefaults.AuthenticationScheme)
+    .Configure<TimeProvider>((options, clock) =>
     {
         options.MapInboundClaims = false;
         options.TokenValidationParameters = new TokenValidationParameters
@@ -38,7 +55,8 @@ builder.Services
             ValidIssuer = TokenIssuer.Issuer,
             ValidAudience = TokenIssuer.Audience,
             IssuerSigningKey = signingKey,
-            ClockSkew = TimeSpan.Zero
+            LifetimeValidator = (notBefore, expires, _, _) =>
+                TokenLifetime.IsValid(notBefore, expires, clock.GetUtcNow().UtcDateTime)
         };
     });
 builder.Services.AddAuthorizationBuilder()
@@ -55,14 +73,15 @@ app.MapAuthEndpoints();
 app.MapParcelEndpoints();
 
 await InitializeDatabaseAsync(app);
-app.Run();
+await app.RunAsync();
+return 0;
 
 static async Task InitializeDatabaseAsync(WebApplication app)
 {
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
-    await db.Database.EnsureCreatedAsync();
-    if (app.Environment.IsDevelopment())
+    await DatabaseInitializer.InitializeAsync(db);
+    if (app.Configuration.GetValue("Seed:Enabled", false))
     {
         var clock = scope.ServiceProvider.GetRequiredService<TimeProvider>();
         await DevelopmentSeeder.SeedAsync(db, app.Configuration["Seed:Password"] ?? "", clock);

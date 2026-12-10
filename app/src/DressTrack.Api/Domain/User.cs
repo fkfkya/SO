@@ -10,4 +10,6 @@ public class User
     public Role Role { get; set; }
     public int? StoreId { get; set; }
     public int? PickupPointId { get; set; }
+    public int FailedLoginCount { get; set; }
+    public DateTimeOffset? LockoutEnd { get; set; }
 }
