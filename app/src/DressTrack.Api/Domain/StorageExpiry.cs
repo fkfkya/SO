@@ -16,7 +16,7 @@ public sealed class StorageExpiry(AppDbContext db, ParcelTransitions transitions
         var returned = 0;
         foreach (var parcelId in overdueIds)
         {
-            if (await transitions.TryApplyAsync(Transition.ExpireStorage(parcelId, now), ct))
+            if (await transitions.TryApplyAsync(Transition.ExpireStorage(parcelId), ct))
             {
                 returned++;
             }

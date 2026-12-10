@@ -78,7 +78,7 @@ public class TransitionIntegrityTests(ApiFactory factory) : IClassFixture<ApiFac
         var id = await _scenario.AwaitingPickupAsync();
         var parcel = await _scenario.LoadAsync(id);
         var operatorId = await factory.UserIdAsync("operator1");
-        var issue = Transition.Issue(id, parcel.ArrivedAt, operatorId, factory.Clock.GetUtcNow());
+        var issue = Transition.Issue(id, parcel.ArrivedAt, operatorId);
         factory.Clock.Advance(Parcel.StoragePeriod);
 
         var applied = await ApplyAsync(issue);

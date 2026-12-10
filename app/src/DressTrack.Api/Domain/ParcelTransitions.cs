@@ -11,20 +11,19 @@ public sealed record Transition(
     ParcelStatus To,
     Guid? ActorId,
     string? Reason = null,
-    Expression<Func<Parcel, bool>>? Condition = null,
+    Func<DateTimeOffset, Expression<Func<Parcel, bool>>>? ConditionAt = null,
     Action<UpdateSettersBuilder<Parcel>>? Setters = null)
 {
-    public static Transition Issue(Guid parcelId, DateTimeOffset? arrivedAt, Guid operatorId,
-        DateTimeOffset now) =>
+    public static Transition Issue(Guid parcelId, DateTimeOffset? arrivedAt, Guid operatorId) =>
         new(parcelId, ParcelStatus.AwaitingPickup, ParcelStatus.Issued, operatorId,
-            Condition: p => p.StorageDeadline > now
+            ConditionAt: appliedAt => p => p.StorageDeadline > appliedAt
                 && p.FailedPickupAttempts < Parcel.MaxFailedPickupAttempts
                 && p.ArrivedAt == arrivedAt);
 
-    public static Transition ExpireStorage(Guid parcelId, DateTimeOffset now) =>
+    public static Transition ExpireStorage(Guid parcelId) =>
         new(parcelId, ParcelStatus.AwaitingPickup, ParcelStatus.Returning, ActorId: null,
             Reason: nameof(ReturnReason.StorageExpired),
-            Condition: p => p.StorageDeadline <= now,
+            ConditionAt: appliedAt => p => p.StorageDeadline <= appliedAt,
             Setters: s => s.SetProperty(p => p.ReturnReason, ReturnReason.StorageExpired));
 }
 
@@ -33,11 +32,12 @@ public sealed class ParcelTransitions(AppDbContext db, TimeProvider clock)
     public async Task<bool> TryApplyAsync(Transition transition, CancellationToken ct = default)
     {
         await using var dbTransaction = await db.Database.BeginTransactionAsync(ct);
+        var appliedAt = clock.GetUtcNow();
 
         var target = db.Parcels.Where(p => p.Id == transition.ParcelId && p.Status == transition.From);
-        if (transition.Condition is not null)
+        if (transition.ConditionAt is not null)
         {
-            target = target.Where(transition.Condition);
+            target = target.Where(transition.ConditionAt(appliedAt));
         }
 
         var updatedRows = await target.ExecuteUpdateAsync(setters =>
@@ -58,7 +58,7 @@ public sealed class ParcelTransitions(AppDbContext db, TimeProvider clock)
             FromStatus = transition.From,
             ToStatus = transition.To,
             ChangedBy = transition.ActorId,
-            ChangedAt = clock.GetUtcNow(),
+            ChangedAt = appliedAt,
             Reason = transition.Reason
         });
         await db.SaveChangesAsync(ct);

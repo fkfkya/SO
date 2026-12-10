@@ -153,7 +153,7 @@ public static class ParcelCommandEndpoints
         }
 
         var applied = await services.Transitions.TryApplyAsync(
-            Transition.Issue(id, parcel.ArrivedAt, user!.Id, now));
+            Transition.Issue(id, parcel.ArrivedAt, user!.Id));
         return applied
             ? await ParcelResponses.ViewAsync(id, user, services)
             : ParcelResponses.Conflict(WrongStatusMessage);
