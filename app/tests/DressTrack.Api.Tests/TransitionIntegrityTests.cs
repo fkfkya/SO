@@ -73,6 +73,21 @@ public class TransitionIntegrityTests(ApiFactory factory) : IClassFixture<ApiFac
     }
 
     [Fact]
+    public async Task IssueDecidedBeforeDeadline_IsRejectedWhenAppliedAfterDeadline()
+    {
+        var id = await _scenario.AwaitingPickupAsync();
+        var parcel = await _scenario.LoadAsync(id);
+        var operatorId = await factory.UserIdAsync("operator1");
+        var issue = Transition.Issue(id, parcel.ArrivedAt, operatorId, factory.Clock.GetUtcNow());
+        factory.Clock.Advance(Parcel.StoragePeriod);
+
+        var applied = await ApplyAsync(issue);
+
+        Assert.False(applied);
+        Assert.Equal(ParcelStatus.AwaitingPickup, (await _scenario.LoadAsync(id)).Status);
+    }
+
+    [Fact]
     public async Task ExpiredParcel_CannotBeIssued_BeforeJobRuns()
     {
         var id = await _scenario.AwaitingPickupAsync();
