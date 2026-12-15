@@ -1,0 +1,510 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="9b7f57c4-95ec-4445-80d2-ff730f062f39" name="@MacBook-Air-2 2026-12-16 02:04:21" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-16T02:04:21.5951290+03:00" queuing="2026-12-16T02:04:21.5951290+03:00" start="2026-12-16T02:04:12.3686230+03:00" finish="2026-12-16T02:04:21.6432740+03:00" />
+  <TestSettings name="default" id="748e4f8a-c361-4a55-ba99-f9bc2abc9c54">
+    <Deployment runDeploymentRoot="_MacBook-Air-2_2026-12-16_02_04_21" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="7038a16a-425b-41be-8290-9f5cd21a1c56" testId="0a9aac22-c988-31cf-b45d-c621f0b4da14" testName="DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: &quot;/parcels&quot;, expected: Unauthorized)" computerName="MacBook-Air-2" duration="00:00:00.0052664" startTime="2026-12-16T02:04:21.3585480+03:00" endTime="2026-12-16T02:04:21.3590270+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7038a16a-425b-41be-8290-9f5cd21a1c56">
+      <Output>
+        <ErrorInfo>
+          <Message>X-Content-Type-Options must be present</Message>
+          <StackTrace>   at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response) in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 33
+   at DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(String path, HttpStatusCode expected) in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 15
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="02ea65ef-b2e4-48d5-989a-f830201b7178" testId="0acc5a00-8597-324e-5b05-c0d63622cbc6" testName="DressTrack.Api.Tests.SecurityHeadersTests.BuyerParcelCard_WithPickupCode_IsNotCacheable" computerName="MacBook-Air-2" duration="00:00:03.1800392" startTime="2026-12-16T02:04:16.2022540+03:00" endTime="2026-12-16T02:04:19.7352280+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="02ea65ef-b2e4-48d5-989a-f830201b7178">
+      <Output>
+        <ErrorInfo>
+          <Message>X-Content-Type-Options must be present</Message>
+          <StackTrace>   at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response) in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 33
+   at DressTrack.Api.Tests.SecurityHeadersTests.BuyerParcelCard_WithPickupCode_IsNotCacheable() in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 28
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f456c9f0-66ea-45a3-863e-1534d6439797" testId="184e1afa-101f-b896-4a56-37807cdd4f5d" testName="DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: &quot;/health&quot;, expected: OK)" computerName="MacBook-Air-2" duration="00:00:00.0226943" startTime="2026-12-16T02:04:21.3641560+03:00" endTime="2026-12-16T02:04:21.3645050+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f456c9f0-66ea-45a3-863e-1534d6439797">
+      <Output>
+        <ErrorInfo>
+          <Message>X-Content-Type-Options must be present</Message>
+          <StackTrace>   at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response) in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 33
+   at DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(String path, HttpStatusCode expected) in /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs:line 15
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: &quot;/parcels&quot;, expected: Unauthorized)" storage="/users/tufyak/desktop/software/app/tests/dresstrack.api.tests/bin/debug/net10.0/dresstrack.api.tests.dll" id="0a9aac22-c988-31cf-b45d-c621f0b4da14">
+      <Execution id="7038a16a-425b-41be-8290-9f5cd21a1c56" />
+      <TestMethod codeBase="/Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/bin/Debug/net10.0/DressTrack.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="DressTrack.Api.Tests.SecurityHeadersTests" name="AnonymousResponses_ForbidSniffingAndCaching" />
+    </UnitTest>
+    <UnitTest name="DressTrack.Api.Tests.SecurityHeadersTests.BuyerParcelCard_WithPickupCode_IsNotCacheable" storage="/users/tufyak/desktop/software/app/tests/dresstrack.api.tests/bin/debug/net10.0/dresstrack.api.tests.dll" id="0acc5a00-8597-324e-5b05-c0d63622cbc6">
+      <Execution id="02ea65ef-b2e4-48d5-989a-f830201b7178" />
+      <TestMethod codeBase="/Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/bin/Debug/net10.0/DressTrack.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="DressTrack.Api.Tests.SecurityHeadersTests" name="BuyerParcelCard_WithPickupCode_IsNotCacheable" />
+    </UnitTest>
+    <UnitTest name="DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: &quot;/health&quot;, expected: OK)" storage="/users/tufyak/desktop/software/app/tests/dresstrack.api.tests/bin/debug/net10.0/dresstrack.api.tests.dll" id="184e1afa-101f-b896-4a56-37807cdd4f5d">
+      <Execution id="f456c9f0-66ea-45a3-863e-1534d6439797" />
+      <TestMethod codeBase="/Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/bin/Debug/net10.0/DressTrack.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="DressTrack.Api.Tests.SecurityHeadersTests" name="AnonymousResponses_ForbidSniffingAndCaching" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="0a9aac22-c988-31cf-b45d-c621f0b4da14" executionId="7038a16a-425b-41be-8290-9f5cd21a1c56" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0acc5a00-8597-324e-5b05-c0d63622cbc6" executionId="02ea65ef-b2e4-48d5-989a-f830201b7178" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="184e1afa-101f-b896-4a56-37807cdd4f5d" executionId="f456c9f0-66ea-45a3-863e-1534d6439797" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="3" executed="3" passed="0" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.05]   Discovering: DressTrack.Api.Tests
+[xUnit.net 00:00:00.09]   Discovered:  DressTrack.Api.Tests
+[xUnit.net 00:00:00.11]   Starting:    DressTrack.Api.Tests
+[testcontainers.org 00:00:00.16] Connected to Docker:
+  Host: unix:///var/run/docker.sock
+  Server Version: 28.5.1
+  Kernel Version: 6.10.14-linuxkit
+  API Version: 1.51
+  Operating System: Docker Desktop
+  Total Memory: 3.83 GB
+  Labels: 
+    com.docker.desktop.address=unix:///Users/tufyak/Library/Containers/com.docker.docker/Data/docker-cli.sock
+[testcontainers.org 00:00:00.36] Docker container 431cf435bcbd created
+[testcontainers.org 00:00:00.61] Start Docker container 431cf435bcbd
+[testcontainers.org 00:00:00.76] Wait for Docker container 431cf435bcbd to complete readiness checks
+[testcontainers.org 00:00:01.83] Docker container 431cf435bcbd ready
+[testcontainers.org 00:00:01.92] Docker container 258026a4b00f created
+[testcontainers.org 00:00:01.93] Start Docker container 258026a4b00f
+[testcontainers.org 00:00:02.06] Wait for Docker container 258026a4b00f to complete readiness checks
+[testcontainers.org 00:00:02.07] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container 258026a4b00f
+[testcontainers.org 00:00:03.22] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container 258026a4b00f
+[testcontainers.org 00:00:03.29] Docker container 258026a4b00f ready
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (35ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE WHEN COUNT(*) = 0 THEN FALSE ELSE TRUE END
+      FROM pg_class AS cls
+      JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+      WHERE
+              cls.relkind IN ('r', 'v', 'm', 'f', 'p') AND
+              ns.nspname NOT IN ('pg_catalog', 'information_schema') AND
+              -- Exclude tables which are members of PG extensions
+              NOT EXISTS (
+                  SELECT 1 FROM pg_depend WHERE
+                      classid=(
+                          SELECT cls.oid
+                          FROM pg_class AS cls
+                                   JOIN pg_namespace AS ns ON ns.oid = cls.relnamespace
+                          WHERE relname='pg_class' AND ns.nspname='pg_catalog'
+                      ) AND
+                      objid=cls.oid AND
+                      deptype IN ('e', 'x')
+              )
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "PickupPoints" (
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+          "Address" text NOT NULL,
+          CONSTRAINT "PK_PickupPoints" PRIMARY KEY ("Id")
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Stores" (
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+          "Name" text NOT NULL,
+          CONSTRAINT "PK_Stores" PRIMARY KEY ("Id")
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Users" (
+          "Id" uuid NOT NULL,
+          "Login" character varying(200) NOT NULL,
+          "PasswordHash" text NOT NULL,
+          "DisplayName" text NOT NULL,
+          "Phone" text,
+          "Role" text NOT NULL,
+          "StoreId" integer,
+          "PickupPointId" integer,
+          "FailedLoginCount" integer NOT NULL,
+          "LockoutEnd" timestamp with time zone,
+          CONSTRAINT "PK_Users" PRIMARY KEY ("Id"),
+          CONSTRAINT "FK_Users_PickupPoints_PickupPointId" FOREIGN KEY ("PickupPointId") REFERENCES "PickupPoints" ("Id"),
+          CONSTRAINT "FK_Users_Stores_StoreId" FOREIGN KEY ("StoreId") REFERENCES "Stores" ("Id")
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Parcels" (
+          "Id" uuid NOT NULL,
+          "TrackingNumber" character varying(50) NOT NULL,
+          "OrderNumber" character varying(50) NOT NULL,
+          "StoreId" integer NOT NULL,
+          "RecipientId" uuid NOT NULL,
+          "PickupPointId" integer NOT NULL,
+          "Status" text NOT NULL,
+          "StorageCell" character varying(50),
+          "CreatedAt" timestamp with time zone NOT NULL,
+          "ArrivedAt" timestamp with time zone,
+          "StorageDeadline" timestamp with time zone,
+          "FailedPickupAttempts" integer NOT NULL,
+          "ReturnReason" text,
+          "ReturnComment" character varying(500),
+          CONSTRAINT "PK_Parcels" PRIMARY KEY ("Id"),
+          CONSTRAINT "FK_Parcels_PickupPoints_PickupPointId" FOREIGN KEY ("PickupPointId") REFERENCES "PickupPoints" ("Id") ON DELETE CASCADE,
+          CONSTRAINT "FK_Parcels_Stores_StoreId" FOREIGN KEY ("StoreId") REFERENCES "Stores" ("Id") ON DELETE CASCADE,
+          CONSTRAINT "FK_Parcels_Users_RecipientId" FOREIGN KEY ("RecipientId") REFERENCES "Users" ("Id") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "ParcelItems" (
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+          "ParcelId" uuid NOT NULL,
+          "Name" character varying(200) NOT NULL,
+          "Size" character varying(50) NOT NULL,
+          "Quantity" integer NOT NULL,
+          "Price" numeric(10,2) NOT NULL,
+          CONSTRAINT "PK_ParcelItems" PRIMARY KEY ("Id"),
+          CONSTRAINT "FK_ParcelItems_Parcels_ParcelId" FOREIGN KEY ("ParcelId") REFERENCES "Parcels" ("Id") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "ParcelStatusHistory" (
+          "Id" bigint GENERATED BY DEFAULT AS IDENTITY,
+          "ParcelId" uuid NOT NULL,
+          "FromStatus" text,
+          "ToStatus" text NOT NULL,
+          "ChangedBy" uuid,
+          "ChangedAt" timestamp with time zone NOT NULL,
+          "Reason" character varying(50),
+          CONSTRAINT "PK_ParcelStatusHistory" PRIMARY KEY ("Id"),
+          CONSTRAINT "FK_ParcelStatusHistory_Parcels_ParcelId" FOREIGN KEY ("ParcelId") REFERENCES "Parcels" ("Id") ON DELETE RESTRICT
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_ParcelItems_ParcelId" ON "ParcelItems" ("ParcelId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Parcels_PickupPointId" ON "Parcels" ("PickupPointId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Parcels_RecipientId" ON "Parcels" ("RecipientId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Parcels_StoreId" ON "Parcels" ("StoreId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE UNIQUE INDEX "IX_Parcels_TrackingNumber" ON "Parcels" ("TrackingNumber");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_ParcelStatusHistory_ParcelId" ON "ParcelStatusHistory" ("ParcelId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE UNIQUE INDEX "IX_Users_Login" ON "Users" ("Login");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Users_PickupPointId" ON "Users" ("PickupPointId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Users_StoreId" ON "Users" ("StoreId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE OR REPLACE FUNCTION reject_history_change() RETURNS trigger
+      LANGUAGE plpgsql AS $$
+      BEGIN
+          RAISE EXCEPTION 'ParcelStatusHistory is append-only'
+              USING ERRCODE = 'insufficient_privilege';
+      END;
+      $$;
+      DROP TRIGGER IF EXISTS history_append_only ON "ParcelStatusHistory";
+      CREATE TRIGGER history_append_only
+          BEFORE UPDATE OR DELETE ON "ParcelStatusHistory"
+          FOR EACH ROW EXECUTE FUNCTION reject_history_change();
+      DROP TRIGGER IF EXISTS history_no_truncate ON "ParcelStatusHistory";
+      CREATE TRIGGER history_no_truncate
+          BEFORE TRUNCATE ON "ParcelStatusHistory"
+          FOR EACH STATEMENT EXECUTE FUNCTION reject_history_change();
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS u)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "PickupPoints" ("Address")
+      VALUES (@p0)
+      RETURNING "Id";
+      INSERT INTO "PickupPoints" ("Address")
+      VALUES (@p1)
+      RETURNING "Id";
+      INSERT INTO "Stores" ("Name")
+      VALUES (@p2)
+      RETURNING "Id";
+      INSERT INTO "Stores" ("Name")
+      VALUES (@p3)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Int32), @p8='?', @p9='?' (DbType = Int32), @p10='?' (DbType = Guid), @p11='?', @p12='?' (DbType = Int32), @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p16='?', @p17='?' (DbType = Int32), @p18='?', @p19='?' (DbType = Int32), @p20='?' (DbType = Guid), @p21='?', @p22='?' (DbType = Int32), @p23='?' (DbType = DateTime), @p24='?', @p25='?', @p26='?', @p27='?' (DbType = Int32), @p28='?', @p29='?' (DbType = Int32), @p30='?' (DbType = Guid), @p31='?', @p32='?' (DbType = Int32), @p33='?' (DbType = DateTime), @p34='?', @p35='?', @p36='?', @p37='?' (DbType = Int32), @p38='?', @p39='?' (DbType = Int32), @p40='?' (DbType = Guid), @p41='?', @p42='?' (DbType = Int32), @p43='?' (DbType = DateTime), @p44='?', @p45='?', @p46='?', @p47='?' (DbType = Int32), @p48='?', @p49='?' (DbType = Int32), @p50='?' (DbType = Guid), @p51='?', @p52='?' (DbType = Int32), @p53='?' (DbType = DateTime), @p54='?', @p55='?', @p56='?', @p57='?' (DbType = Int32), @p58='?', @p59='?' (DbType = Int32), @p60='?' (DbType = Guid), @p61='?' (DbType = DateTime), @p62='?' (DbType = DateTime), @p63='?' (DbType = Int32), @p64='?', @p65='?' (DbType = Int32), @p66='?' (DbType = Guid), @p67='?', @p68='?', @p69='?', @p70='?', @p71='?' (DbType = DateTime), @p72='?' (DbType = Int32), @p73='?', @p74='?' (DbType = Guid), @p75='?' (DbType = DateTime), @p76='?' (DbType = DateTime), @p77='?' (DbType = Int32), @p78='?', @p79='?' (DbType = Int32), @p80='?' (DbType = Guid), @p81='?', @p82='?', @p83='?', @p84='?', @p85='?' (DbType = DateTime), @p86='?' (DbType = Int32), @p87='?', @p88='?' (DbType = Guid), @p89='?' (DbType = DateTime), @p90='?' (DbType = DateTime), @p91='?' (DbType = Int32), @p92='?', @p93='?' (DbType = Int32), @p94='?' (DbType = Guid), @p95='?', @p96='?', @p97='?', @p98='?', @p99='?' (DbType = DateTime), @p100='?' (DbType = Int32), @p101='?', @p102='?', @p103='?' (DbType = Guid), @p104='?' (DbType = Decimal), @p105='?' (DbType = Int32), @p106='?', @p107='?', @p108='?' (DbType = Guid), @p109='?' (DbType = Decimal), @p110='?' (DbType = Int32), @p111='?', @p112='?', @p113='?' (DbType = Guid), @p114='?' (DbType = Decimal), @p115='?' (DbType = Int32), @p116='?', @p117='?' (DbType = DateTime), @p118='?' (DbType = Guid), @p119='?', @p120='?' (DbType = Guid), @p121='?', @p122='?', @p123='?' (DbType = DateTime), @p124='?' (DbType = Guid), @p125='?', @p126='?' (DbType = Guid), @p127='?', @p128='?', @p129='?' (DbType = DateTime), @p130='?' (DbType = Guid), @p131='?', @p132='?' (DbType = Guid), @p133='?', @p134='?', @p135='?' (DbType = DateTime), @p136='?' (DbType = Guid), @p137='?', @p138='?' (DbType = Guid), @p139='?', @p140='?', @p141='?' (DbType = DateTime), @p142='?' (DbType = Guid), @p143='?', @p144='?' (DbType = Guid), @p145='?', @p146='?', @p147='?' (DbType = DateTime), @p148='?' (DbType = Guid), @p149='?', @p150='?' (DbType = Guid), @p151='?', @p152='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39);
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p40, @p41, @p42, @p43, @p44, @p45, @p46, @p47, @p48, @p49);
+      INSERT INTO "Users" ("Id", "DisplayName", "FailedLoginCount", "LockoutEnd", "Login", "PasswordHash", "Phone", "PickupPointId", "Role", "StoreId")
+      VALUES (@p50, @p51, @p52, @p53, @p54, @p55, @p56, @p57, @p58, @p59);
+      INSERT INTO "Parcels" ("Id", "ArrivedAt", "CreatedAt", "FailedPickupAttempts", "OrderNumber", "PickupPointId", "RecipientId", "ReturnComment", "ReturnReason", "Status", "StorageCell", "StorageDeadline", "StoreId", "TrackingNumber")
+      VALUES (@p60, @p61, @p62, @p63, @p64, @p65, @p66, @p67, @p68, @p69, @p70, @p71, @p72, @p73);
+      INSERT INTO "Parcels" ("Id", "ArrivedAt", "CreatedAt", "FailedPickupAttempts", "OrderNumber", "PickupPointId", "RecipientId", "ReturnComment", "ReturnReason", "Status", "StorageCell", "StorageDeadline", "StoreId", "TrackingNumber")
+      VALUES (@p74, @p75, @p76, @p77, @p78, @p79, @p80, @p81, @p82, @p83, @p84, @p85, @p86, @p87);
+      INSERT INTO "Parcels" ("Id", "ArrivedAt", "CreatedAt", "FailedPickupAttempts", "OrderNumber", "PickupPointId", "RecipientId", "ReturnComment", "ReturnReason", "Status", "StorageCell", "StorageDeadline", "StoreId", "TrackingNumber")
+      VALUES (@p88, @p89, @p90, @p91, @p92, @p93, @p94, @p95, @p96, @p97, @p98, @p99, @p100, @p101);
+      INSERT INTO "ParcelItems" ("Name", "ParcelId", "Price", "Quantity", "Size")
+      VALUES (@p102, @p103, @p104, @p105, @p106)
+      RETURNING "Id";
+      INSERT INTO "ParcelItems" ("Name", "ParcelId", "Price", "Quantity", "Size")
+      VALUES (@p107, @p108, @p109, @p110, @p111)
+      RETURNING "Id";
+      INSERT INTO "ParcelItems" ("Name", "ParcelId", "Price", "Quantity", "Size")
+      VALUES (@p112, @p113, @p114, @p115, @p116)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p117, @p118, @p119, @p120, @p121, @p122)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p123, @p124, @p125, @p126, @p127, @p128)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p129, @p130, @p131, @p132, @p133, @p134)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p135, @p136, @p137, @p138, @p139, @p140)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p141, @p142, @p143, @p144, @p145, @p146)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p147, @p148, @p149, @p150, @p151, @p152)
+      RETURNING "Id";
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/tufyak/Desktop/Software/app/src/DressTrack.Api
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@request_Login='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Login" = @request_Login
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p='?' (DbType = Int32), @user_Id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" AS u
+      SET "FailedLoginCount" = @p,
+          "LockoutEnd" = NULL
+      WHERE u."Id" = @user_Id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@request_Login='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Login" = @request_Login
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32), @user_Id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" AS u
+      SET "FailedLoginCount" = @p,
+          "LockoutEnd" = NULL
+      WHERE u."Id" = @user_Id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@login='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id"
+      FROM "Users" AS u
+      WHERE u."Login" = @login
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Id" = @userId
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@recipientId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Users" AS u
+          WHERE u."Id" = @recipientId AND u."Role" = 'Buyer')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@pickupPointId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "PickupPoints" AS p
+          WHERE p."Id" = @pickupPointId)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Int32), @p4='?', @p5='?' (DbType = Int32), @p6='?' (DbType = Guid), @p7='?', @p8='?', @p9='?', @p10='?', @p11='?' (DbType = DateTime), @p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = Guid), @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?', @p19='?' (DbType = DateTime), @p20='?' (DbType = Guid), @p21='?', @p22='?' (DbType = Guid), @p23='?', @p24='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Parcels" ("Id", "ArrivedAt", "CreatedAt", "FailedPickupAttempts", "OrderNumber", "PickupPointId", "RecipientId", "ReturnComment", "ReturnReason", "Status", "StorageCell", "StorageDeadline", "StoreId", "TrackingNumber")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+      INSERT INTO "ParcelItems" ("Name", "ParcelId", "Price", "Quantity", "Size")
+      VALUES (@p14, @p15, @p16, @p17, @p18)
+      RETURNING "Id";
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p19, @p20, @p21, @p22, @p23, @p24)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@request_Login='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Login" = @request_Login
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @user_Id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" AS u
+      SET "FailedLoginCount" = @p,
+          "LockoutEnd" = NULL
+      WHERE u."Id" = @user_Id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Id" = @userId
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@storeId='?' (DbType = Int32), @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT p."Id", p."ArrivedAt", p."CreatedAt", p."FailedPickupAttempts", p."OrderNumber", p."PickupPointId", p."RecipientId", p."ReturnComment", p."ReturnReason", p."Status", p."StorageCell", p."StorageDeadline", p."StoreId", p."TrackingNumber"
+      FROM "Parcels" AS p
+      WHERE p."StoreId" = @storeId AND p."Id" = @id
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p='?', @transition_ParcelId='?' (DbType = Guid), @transition_From='?'], CommandType='Text', CommandTimeout='30']
+      UPDATE "Parcels" AS p
+      SET "Status" = @p
+      WHERE p."Id" = @transition_ParcelId AND p."Status" = @transition_From
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Guid), @p2='?', @p3='?' (DbType = Guid), @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@storeId='?' (DbType = Int32), @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT p1."Id", p1."ArrivedAt", p1."CreatedAt", p1."FailedPickupAttempts", p1."OrderNumber", p1."PickupPointId", p1."RecipientId", p1."ReturnComment", p1."ReturnReason", p1."Status", p1."StorageCell", p1."StorageDeadline", p1."StoreId", p1."TrackingNumber", p0."Id", p0."Name", p0."ParcelId", p0."Price", p0."Quantity", p0."Size"
+      FROM (
+          SELECT p."Id", p."ArrivedAt", p."CreatedAt", p."FailedPickupAttempts", p."OrderNumber", p."PickupPointId", p."RecipientId", p."ReturnComment", p."ReturnReason", p."Status", p."StorageCell", p."StorageDeadline", p."StoreId", p."TrackingNumber"
+          FROM "Parcels" AS p
+          WHERE p."StoreId" = @storeId AND p."Id" = @id
+          LIMIT 2
+      ) AS p1
+      LEFT JOIN "ParcelItems" AS p0 ON p1."Id" = p0."ParcelId"
+      ORDER BY p1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@request_Login='?'], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Login" = @request_Login
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32), @user_Id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      UPDATE "Users" AS u
+      SET "FailedLoginCount" = @p,
+          "LockoutEnd" = NULL
+      WHERE u."Id" = @user_Id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Id" = @userId
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@pointId='?' (DbType = Int32), @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT p."Id", p."ArrivedAt", p."CreatedAt", p."FailedPickupAttempts", p."OrderNumber", p."PickupPointId", p."RecipientId", p."ReturnComment", p."ReturnReason", p."Status", p."StorageCell", p."StorageDeadline", p."StoreId", p."TrackingNumber"
+      FROM "Parcels" AS p
+      WHERE p."PickupPointId" = @pointId AND p."Id" = @id
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32), @transition_ParcelId='?' (DbType = Guid), @transition_From='?'], CommandType='Text', CommandTimeout='30']
+      UPDATE "Parcels" AS p
+      SET "Status" = @p,
+          "StorageCell" = @p3,
+          "ArrivedAt" = @p4,
+          "StorageDeadline" = @p5,
+          "FailedPickupAttempts" = @p6
+      WHERE p."Id" = @transition_ParcelId AND p."Status" = @transition_From
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = Guid), @p2='?', @p3='?' (DbType = Guid), @p4='?', @p5='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "ParcelStatusHistory" ("ChangedAt", "ChangedBy", "FromStatus", "ParcelId", "Reason", "ToStatus")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@pointId='?' (DbType = Int32), @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT p1."Id", p1."ArrivedAt", p1."CreatedAt", p1."FailedPickupAttempts", p1."OrderNumber", p1."PickupPointId", p1."RecipientId", p1."ReturnComment", p1."ReturnReason", p1."Status", p1."StorageCell", p1."StorageDeadline", p1."StoreId", p1."TrackingNumber", p0."Id", p0."Name", p0."ParcelId", p0."Price", p0."Quantity", p0."Size"
+      FROM (
+          SELECT p."Id", p."ArrivedAt", p."CreatedAt", p."FailedPickupAttempts", p."OrderNumber", p."PickupPointId", p."RecipientId", p."ReturnComment", p."ReturnReason", p."Status", p."StorageCell", p."StorageDeadline", p."StoreId", p."TrackingNumber"
+          FROM "Parcels" AS p
+          WHERE p."PickupPointId" = @pointId AND p."Id" = @id
+          LIMIT 2
+      ) AS p1
+      LEFT JOIN "ParcelItems" AS p0 ON p1."Id" = p0."ParcelId"
+      ORDER BY p1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."DisplayName", u."FailedLoginCount", u."LockoutEnd", u."Login", u."PasswordHash", u."Phone", u."PickupPointId", u."Role", u."StoreId"
+      FROM "Users" AS u
+      WHERE u."Id" = @userId
+      LIMIT 2
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@user_Id='?' (DbType = Guid), @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT p1."Id", p1."ArrivedAt", p1."CreatedAt", p1."FailedPickupAttempts", p1."OrderNumber", p1."PickupPointId", p1."RecipientId", p1."ReturnComment", p1."ReturnReason", p1."Status", p1."StorageCell", p1."StorageDeadline", p1."StoreId", p1."TrackingNumber", p0."Id", p0."Name", p0."ParcelId", p0."Price", p0."Quantity", p0."Size"
+      FROM (
+          SELECT p."Id", p."ArrivedAt", p."CreatedAt", p."FailedPickupAttempts", p."OrderNumber", p."PickupPointId", p."RecipientId", p."ReturnComment", p."ReturnReason", p."Status", p."StorageCell", p."StorageDeadline", p."StoreId", p."TrackingNumber"
+          FROM "Parcels" AS p
+          WHERE p."RecipientId" = @user_Id AND p."Id" = @id
+          LIMIT 2
+      ) AS p1
+      LEFT JOIN "ParcelItems" AS p0 ON p1."Id" = p0."ParcelId"
+      ORDER BY p1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+[xUnit.net 00:00:07.13]       X-Content-Type-Options must be present
+[xUnit.net 00:00:07.13]       Stack Trace:
+[testcontainers.org 00:00:06.92] Delete Docker container 258026a4b00f
+[xUnit.net 00:00:07.16]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(33,0): at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response)
+[xUnit.net 00:00:07.16]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(28,0): at DressTrack.Api.Tests.SecurityHeadersTests.BuyerParcelCard_WithPickupCode_IsNotCacheable()
+[xUnit.net 00:00:07.16]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:08.70]       X-Content-Type-Options must be present
+[xUnit.net 00:00:08.70]       Stack Trace:
+[xUnit.net 00:00:08.70]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(33,0): at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response)
+[xUnit.net 00:00:08.70]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(15,0): at DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(String path, HttpStatusCode expected)
+[xUnit.net 00:00:08.70]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:08.70]       X-Content-Type-Options must be present
+[xUnit.net 00:00:08.70]       Stack Trace:
+[xUnit.net 00:00:08.70]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(33,0): at DressTrack.Api.Tests.SecurityHeadersTests.AssertSecurityHeaders(HttpResponseMessage response)
+[xUnit.net 00:00:08.70]         /Users/tufyak/Desktop/Software/app/tests/DressTrack.Api.Tests/SecurityHeadersTests.cs(15,0): at DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(String path, HttpStatusCode expected)
+[xUnit.net 00:00:08.70]         --- End of stack trace from previous location ---
+[xUnit.net 00:00:08.71]   Finished:    DressTrack.Api.Tests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="MacBook-Air-2" outcome="Error" timestamp="2026-12-16T02:04:19.8174700+03:00">
+        <Text>[xUnit.net 00:00:07.10]     DressTrack.Api.Tests.SecurityHeadersTests.BuyerParcelCard_WithPickupCode_IsNotCacheable [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MacBook-Air-2" outcome="Error" timestamp="2026-12-16T02:04:21.6267140+03:00">
+        <Text>[xUnit.net 00:00:08.70]     DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: "/parcels", expected: Unauthorized) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MacBook-Air-2" outcome="Error" timestamp="2026-12-16T02:04:21.6267710+03:00">
+        <Text>[xUnit.net 00:00:08.70]     DressTrack.Api.Tests.SecurityHeadersTests.AnonymousResponses_ForbidSniffingAndCaching(path: "/health", expected: OK) [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

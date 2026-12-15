@@ -15,6 +15,7 @@ if (args.Contains(ContainerHealthCheck.Argument))
 }
 
 var builder = WebApplication.CreateBuilder(args);
+builder.WebHost.ConfigureKestrel(options => options.AddServerHeader = false);
 var isDevelopment = builder.Environment.IsDevelopment();
 
 var connectionString = builder.Configuration.GetConnectionString("Default")
@@ -64,6 +65,7 @@ builder.Services.AddAuthorizationBuilder()
 
 var app = builder.Build();
 
+app.UseSecurityHeaders();
 app.UseExceptionHandler();
 app.UseAuthentication();
 app.UseAuthorization();
