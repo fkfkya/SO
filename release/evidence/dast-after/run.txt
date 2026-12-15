@@ -1,0 +1,6 @@
+commit=549d08aa43400a51f48bcbbefcbb7239b6316954
+dirty=false
+api_image_id=sha256:5f4c27ee19d2c4ed0db7958668dc417409d1ad00ab3fef67421c9e36e1ff412b
+zap_image=zaproxy/zap-stable:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+own_parcel=DT-000001 foreign_parcel=DT-000002 identity=buyer1
+scanned_at=2026-12-15T23:06:23Z

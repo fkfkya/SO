@@ -1,0 +1,24 @@
+  Определение проектов для восстановления...
+  Все проекты обновлены для восстановления.
+
+Использовались следующие источники:
+   https://api.nuget.org/v3/index.json
+
+Проект "DressTrack.Api" содержит следующие обновления пакетов
+   [net10.0]: 
+   Пакет верхнего уровня                                                    Запрошено   Разрешено   Последние
+   > Microsoft.AspNetCore.Authentication.JwtBearer                          10.0.16     10.0.16     11.0.1   
+   > Microsoft.Bcl.Cryptography                                             10.0.16     10.0.16     11.0.1   
+   > Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore      10.0.16     10.0.16     11.0.1   
+   > Npgsql.EntityFrameworkCore.PostgreSQL                                  10.0.4      10.0.4      11.0.0   
+
+Проект "DressTrack.Api.Tests" содержит следующие обновления пакетов
+   [net10.0]: 
+   Пакет верхнего уровня                            Запрошено   Разрешено   Последние
+   > coverlet.collector                             6.0.4       6.0.4       10.1.1   
+   > Microsoft.AspNetCore.Mvc.Testing               10.0.16     10.0.16     11.0.1   
+   > Microsoft.Extensions.TimeProvider.Testing      10.11.1     10.11.1     11.1.0   
+   > Microsoft.NET.Test.Sdk                         17.14.1     17.14.1     18.13.0  
+   > Testcontainers.PostgreSql                      4.16.0      4.16.0      4.17.0   
+   > xunit.runner.visualstudio                      3.1.4       3.1.4       4.0.2    
+

@@ -1,0 +1,147 @@
+
+Report Summary
+
+┌──────────────────────────────────────────────────────────────────────────────────┬─────────────┬─────────────────┬─────────┐
+│                                      Target                                      │    Type     │ Vulnerabilities │ Secrets │
+├──────────────────────────────────────────────────────────────────────────────────┼─────────────┼─────────────────┼─────────┤
+│ /tmp/dresstrack-api.tar (ubuntu 24.04)                                           │   ubuntu    │       32        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼─────────────┼─────────────────┼─────────┤
+│ app/DressTrack.Api.deps.json                                                     │ dotnet-core │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼─────────────┼─────────────────┼─────────┤
+│ usr/share/dotnet/shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.A- │ dotnet-core │        0        │    -    │
+│ pp.deps.json                                                                     │             │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼─────────────┼─────────────────┼─────────┤
+│ usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.16/Microsoft.NETCore.App.dep- │ dotnet-core │        0        │    -    │
+│ s.json                                                                           │             │                 │         │
+└──────────────────────────────────────────────────────────────────────────────────┴─────────────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+/tmp/dresstrack-api.tar (ubuntu 24.04)
+======================================
+Total: 32 (UNKNOWN: 0, LOW: 0, MEDIUM: 31, HIGH: 1, CRITICAL: 0)
+
+┌─────────────┬─────────────────┬──────────┬──────────┬─────────────────────────┬─────────────────────────┬──────────────────────────────────────────────────────────────┐
+│   Library   │  Vulnerability  │ Severity │  Status  │    Installed Version    │      Fixed Version      │                            Title                             │
+├─────────────┼─────────────────┼──────────┼──────────┼─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ gcc-14-base │ CVE-2026-102010 │ MEDIUM   │ fixed    │ 14.2.0-4ubuntu2~24.04.1 │ 14.2.0-4ubuntu2~24.04.2 │ gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of      │
+│             │                 │          │          │                         │                         │ Service via use-after-free in binary heap...                 │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-102010                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114690 │          │ affected │                         │                         │ gcc: Confirmed out-of-bounds read/write in libstdc++         │
+│             │                 │          │          │                         │                         │ parallel `std                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114690                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114691 │          │          │                         │                         │ gcc: Integer wrap in `std                                    │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114691                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115455 │          │          │                         │                         │ gcc: Stack overflow in std::bitset on libstdc++              │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115455                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115456 │          │          │                         │                         │ gcc: Out-of-bounds read in std::from_chars                   │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115456                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-125709 │          │          │                         │                         │ libstdc++: overflow leaves streambuf in inconsistent state   │
+│             │                 │          │          │                         │                         │ on I/O error.                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-125709                  │
+├─────────────┼─────────────────┼──────────┼──────────┼─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libc6       │ CVE-2026-136270 │ HIGH     │ fixed    │ 2.39-0ubuntu8.12        │ 2.39-0ubuntu8.13        │ glibc: Privilege escalation in AT_SECURE programs using      │
+│             │                 │          │          │                         │                         │ OUTPUT_CHARSET environment variable                          │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-136270                  │
+│             ├─────────────────┼──────────┤          │                         │                         ├──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-100290 │ MEDIUM   │          │                         │                         │ glibc: glibc: Denial of Service via memory allocation        │
+│             │                 │          │          │                         │                         │ failure during regular expression...                         │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-100290                  │
+│             ├─────────────────┤          │          │                         │                         ├──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115819 │          │          │                         │                         │ glibc: glibc: Memory corruption via out-of-bounds write in   │
+│             │                 │          │          │                         │                         │ wide scanf functions                                         │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115819                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-121757 │          │ affected │                         │                         │ glibc: glibc: Denial of Service via out-of-bounds read in    │
+│             │                 │          │          │                         │                         │ CP949 character conversion...                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-121757                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-121758 │          │ fixed    │                         │ 2.39-0ubuntu8.13        │ glibc: glibc: Denial of Service via out-of-bounds read in    │
+│             │                 │          │          │                         │                         │ ISO-2022-CN-EXT decoder                                      │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-121758                  │
+│             ├─────────────────┤          │          │                         │                         ├──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-124024 │          │          │                         │                         │ glibc: glibc: Denial of Service via buffer over-read during  │
+│             │                 │          │          │                         │                         │ character conversion                                         │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-124024                  │
+│             ├─────────────────┤          │          │                         │                         ├──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-126765 │          │          │                         │                         │ glibc: glibc: Denial of Service via double free in glob      │
+│             │                 │          │          │                         │                         │ functions                                                    │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-126765                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-145112 │          │ affected │                         │                         │ The regcomp and regexec functions in the GNU C Library       │
+│             │                 │          │          │                         │                         │ version 2.3...                                               │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-145112                  │
+├─────────────┼─────────────────┤          ├──────────┼─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libgcc-s1   │ CVE-2026-102010 │          │ fixed    │ 14.2.0-4ubuntu2~24.04.1 │ 14.2.0-4ubuntu2~24.04.2 │ gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of      │
+│             │                 │          │          │                         │                         │ Service via use-after-free in binary heap...                 │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-102010                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114690 │          │ affected │                         │                         │ gcc: Confirmed out-of-bounds read/write in libstdc++         │
+│             │                 │          │          │                         │                         │ parallel `std                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114690                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114691 │          │          │                         │                         │ gcc: Integer wrap in `std                                    │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114691                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115455 │          │          │                         │                         │ gcc: Stack overflow in std::bitset on libstdc++              │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115455                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115456 │          │          │                         │                         │ gcc: Out-of-bounds read in std::from_chars                   │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115456                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-125709 │          │          │                         │                         │ libstdc++: overflow leaves streambuf in inconsistent state   │
+│             │                 │          │          │                         │                         │ on I/O error.                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-125709                  │
+├─────────────┼─────────────────┤          │          ├─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libssl3t64  │ CVE-2026-120666 │          │          │ 3.0.13-0ubuntu3.18      │                         │ openssl: openssl: Message forgery via improper processing of │
+│             │                 │          │          │                         │                         │ additional authenticated data in...                          │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-120666                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-121481 │          │          │                         │                         │ openssl: openssl: Out-of-bounds write via integer overflow   │
+│             │                 │          │          │                         │                         │ in EVP_EncodeBlock()                                         │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-121481                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-95690  │          │          │                         │                         │ openssl: openssl: Denial of service via crafted              │
+│             │                 │          │          │                         │                         │ out-of-sequence DTLS handshake fragments                     │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-95690                   │
+├─────────────┼─────────────────┤          ├──────────┼─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libstdc++6  │ CVE-2026-102010 │          │ fixed    │ 14.2.0-4ubuntu2~24.04.1 │ 14.2.0-4ubuntu2~24.04.2 │ gcc-toolset-15-gcc: gcc: gcc-toolset-16: gcc: Denial of      │
+│             │                 │          │          │                         │                         │ Service via use-after-free in binary heap...                 │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-102010                  │
+│             ├─────────────────┤          ├──────────┤                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114690 │          │ affected │                         │                         │ gcc: Confirmed out-of-bounds read/write in libstdc++         │
+│             │                 │          │          │                         │                         │ parallel `std                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114690                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-114691 │          │          │                         │                         │ gcc: Integer wrap in `std                                    │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-114691                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115455 │          │          │                         │                         │ gcc: Stack overflow in std::bitset on libstdc++              │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115455                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-115456 │          │          │                         │                         │ gcc: Out-of-bounds read in std::from_chars                   │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-115456                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-125709 │          │          │                         │                         │ libstdc++: overflow leaves streambuf in inconsistent state   │
+│             │                 │          │          │                         │                         │ on I/O error.                                                │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-125709                  │
+├─────────────┼─────────────────┤          │          ├─────────────────────────┼─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│ openssl     │ CVE-2026-120666 │          │          │ 3.0.13-0ubuntu3.18      │                         │ openssl: openssl: Message forgery via improper processing of │
+│             │                 │          │          │                         │                         │ additional authenticated data in...                          │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-120666                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-121481 │          │          │                         │                         │ openssl: openssl: Out-of-bounds write via integer overflow   │
+│             │                 │          │          │                         │                         │ in EVP_EncodeBlock()                                         │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-121481                  │
+│             ├─────────────────┤          │          │                         ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
+│             │ CVE-2026-95690  │          │          │                         │                         │ openssl: openssl: Denial of service via crafted              │
+│             │                 │          │          │                         │                         │ out-of-sequence DTLS handshake fragments                     │
+│             │                 │          │          │                         │                         │ https://avd.aquasec.com/nvd/cve-2026-95690                   │
+└─────────────┴─────────────────┴──────────┴──────────┴─────────────────────────┴─────────────────────────┴──────────────────────────────────────────────────────────────┘

@@ -1,0 +1,9 @@
+commit=549d08aa43400a51f48bcbbefcbb7239b6316954
+image_id=sha256:5f4c27ee19d2c4ed0db7958668dc417409d1ad00ab3fef67421c9e36e1ff412b
+image_user=1654
+trivy=Version: 0.77.0
+syft=Version:       1.57.2
+gitleaks=8.30.1
+sdk=10.0.405
+scanned_at=2026-12-15T23:06:37Z
+image_archive_sha256=ff524551bf40d61c7b9faf388711e618c103fc9e9b84c057a9d353b342665ac1
