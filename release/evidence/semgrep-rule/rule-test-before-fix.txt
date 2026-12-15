@@ -1,0 +1,8 @@
+0/1: 1 unit tests did not pass:
+--------------------------------------------------------------------------------
+	✖ dresstrack-parcel-read-without-visibleto
+	missed lines: [8, 10, 12, 6], incorrect lines: []
+	test file path: /src/app/semgrep/dresstrack.cs
+
+
+No tests for fixes found.

@@ -1,0 +1,40 @@
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 42 files tracked by git with 1 Code rule:
+  Scanning 23 files.
+                  
+                  
+┌────────────────┐
+│ 1 Code Finding │
+└────────────────┘
+                                                       
+    app/src/DressTrack.Api/Endpoints/ParcelEndpoints.cs
+   ❯❯❱ app.semgrep.dresstrack-parcel-read-without-visibleto
+          ❰❰ Blocking ❱❱
+          Parcel read in an endpoint bypasses ParcelAccess.VisibleTo (D-01, SR-01, T-01). Read parcels as
+          Db.Parcels[.AsNoTracking()].VisibleTo(user) before filtering by id.                            
+                                                                                                         
+           64┆ var parcel = await db.Parcels.AsNoTracking()
+           65┆
+           66┆     .Include(p => p.History)
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 1 (1 blocking)
+ • Rules run: 1
+ • Targets scanned: 23
+ • Parsed lines: ~100.0%
+ • Scan skipped: 
+   ◦ Matching --exclude patterns: 2
+   ◦ Files matching .semgrepignore patterns: 13
+ • Scan was limited to files tracked by git
+ • For a detailed list of skipped files and lines, run semgrep with the --verbose flag
+Ran 1 rule on 23 files: 1 finding.
+mutant_exit=1

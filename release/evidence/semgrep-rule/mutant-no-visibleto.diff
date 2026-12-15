@@ -1,0 +1,11 @@
+--- a/app/src/DressTrack.Api/Endpoints/ParcelEndpoints.cs	2026-12-16 02:10:44
++++ b/app/src/DressTrack.Api/Endpoints/ParcelEndpoints.cs
+@@ -62,7 +62,7 @@
+         }
+ 
+         var parcel = await db.Parcels.AsNoTracking()
+-            .VisibleTo(user)
++            
+             .Include(p => p.History)
+             .SingleOrDefaultAsync(p => p.Id == id);
+         return parcel is null

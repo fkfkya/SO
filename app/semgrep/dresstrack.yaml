@@ -14,7 +14,7 @@ rules:
           public static class $CLASS { ... }
       - metavariable-regex:
           metavariable: $CLASS
-          regex: (Endpoints|Responses)$
+          regex: ^\w*(Endpoints|Responses)$
       - pattern-either:
           - pattern: $DB.Parcels.$METHOD(...)
           - pattern: $DB.Parcels.AsNoTracking().$METHOD(...)
