@@ -1,0 +1,2513 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a27bf9-4dfc-7372-9392-cc9ed45dbbb1",
+  "CreatedAt": "2026-12-16T02:11:05.724229+03:00",
+  "ArtifactID": "sha256:49dcc6e6bb31113020e13d2d2b644db849a1355e21eb30c74615839244999459",
+  "ArtifactName": "/var/folders/g7/p106cjqd2n533s120k9_sl800000gn/T/tmp.levrwHVRd8/dresstrack-api.tar",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "Size": 140293120,
+    "OS": {
+      "Family": "ubuntu",
+      "Name": "24.04"
+    },
+    "ImageID": "sha256:db93170eb51c6419dfe2f6cddecf953ef84fd514f038d2e9d48ee3a22307955d",
+    "DiffIDs": [
+      "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335",
+      "sha256:25ea370eadf7b7510c3339dbca048e749f991ffe5fb1a059a08a17f307e9c02f",
+      "sha256:c86beb98ade68fe26c34530452d36cc5f19d4c7e1343ef891b1fc5b0dd77a8d9",
+      "sha256:ec4641e72b9f6420e7f180efdb6c7b098ceef98ff7700198f3d1c8f6eeb7b594",
+      "sha256:0c4fe85676082548b2e9f9eaafaf28ad750adfdf6554f1ae3921a054d88bb8f3",
+      "sha256:c34cf486df16ba9bbb0e0ff2e7ef384b550eb83b371c2b63d4d32fe44424c5ea",
+      "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+    ],
+    "RepoTags": [
+      "dresstrack-api:local"
+    ],
+    "Reference": "dresstrack-api:local",
+    "ImageConfig": {
+      "architecture": "arm64",
+      "created": "2026-12-15T23:07:45.046783304Z",
+      "history": [
+        {
+          "created": "2026-12-15T16:29:28.518869946Z",
+          "created_by": "COPY /rootfs / # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T16:29:29.259407194Z",
+          "created_by": "ENV APP_UID=1654 ASPNETCORE_HTTP_PORTS=8080 DOTNET_RUNNING_IN_CONTAINER=true DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=true",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:29:29.259407194Z",
+          "created_by": "COPY /rootfs/home/app /home/app # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T16:29:29.259407194Z",
+          "created_by": "USER 1654",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:30:14.38879067Z",
+          "created_by": "ENV DOTNET_VERSION=10.0.16",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:30:14.38879067Z",
+          "created_by": "COPY /usr/share/dotnet /usr/share/dotnet # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T16:30:14.731853896Z",
+          "created_by": "COPY /dotnet-symlink /usr/bin # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T16:30:14.731853896Z",
+          "created_by": "ENTRYPOINT [\"/usr/bin/dotnet\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:30:14.731853896Z",
+          "created_by": "CMD [\"--info\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:30:25.084564031Z",
+          "created_by": "ENV ASPNET_VERSION=10.0.16",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T16:30:25.084564031Z",
+          "created_by": "COPY /dotnet /usr/share/dotnet # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T23:07:45.012643929Z",
+          "created_by": "WORKDIR /app",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "ENV ASPNETCORE_HTTP_PORTS=8080",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "COPY /app ./ # buildkit",
+          "comment": "buildkit.dockerfile.v0"
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "USER 1654",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "EXPOSE [8080/tcp]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "HEALTHCHECK \u0026{[\"CMD\" \"dotnet\" \"DressTrack.Api.dll\" \"--healthcheck\"] \"5s\" \"3s\" \"10s\" \"0s\" '\\f'}",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        },
+        {
+          "created": "2026-12-15T23:07:45.046783304Z",
+          "created_by": "ENTRYPOINT [\"dotnet\" \"DressTrack.Api.dll\"]",
+          "comment": "buildkit.dockerfile.v0",
+          "empty_layer": true
+        }
+      ],
+      "os": "linux",
+      "rootfs": {
+        "type": "layers",
+        "diff_ids": [
+          "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335",
+          "sha256:25ea370eadf7b7510c3339dbca048e749f991ffe5fb1a059a08a17f307e9c02f",
+          "sha256:c86beb98ade68fe26c34530452d36cc5f19d4c7e1343ef891b1fc5b0dd77a8d9",
+          "sha256:ec4641e72b9f6420e7f180efdb6c7b098ceef98ff7700198f3d1c8f6eeb7b594",
+          "sha256:0c4fe85676082548b2e9f9eaafaf28ad750adfdf6554f1ae3921a054d88bb8f3",
+          "sha256:c34cf486df16ba9bbb0e0ff2e7ef384b550eb83b371c2b63d4d32fe44424c5ea",
+          "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+        ]
+      },
+      "config": {
+        "Healthcheck": {
+          "Test": [
+            "CMD",
+            "dotnet",
+            "DressTrack.Api.dll",
+            "--healthcheck"
+          ],
+          "Interval": 5000000000,
+          "Timeout": 3000000000,
+          "StartPeriod": 10000000000,
+          "Retries": 12
+        },
+        "Entrypoint": [
+          "dotnet",
+          "DressTrack.Api.dll"
+        ],
+        "Env": [
+          "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+          "APP_UID=1654",
+          "ASPNETCORE_HTTP_PORTS=8080",
+          "DOTNET_RUNNING_IN_CONTAINER=true",
+          "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=true",
+          "DOTNET_VERSION=10.0.16",
+          "ASPNET_VERSION=10.0.16"
+        ],
+        "Labels": {
+          "com.docker.compose.project": "app",
+          "com.docker.compose.service": "api",
+          "com.docker.compose.version": "2.40.3"
+        },
+        "User": "1654",
+        "WorkingDir": "/app",
+        "ExposedPorts": {
+          "8080/tcp": {}
+        },
+        "ArgsEscaped": true
+      }
+    },
+    "Layers": [
+      {
+        "Size": 12601344,
+        "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+        "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+      },
+      {
+        "Size": 2048,
+        "Digest": "sha256:8676a6fa4474c21421dcfe51d370feffb923457f274a354f7093d3f1fc545fd6",
+        "DiffID": "sha256:25ea370eadf7b7510c3339dbca048e749f991ffe5fb1a059a08a17f307e9c02f"
+      },
+      {
+        "Size": 89012736,
+        "Digest": "sha256:7b7e9fc671ef97e54e16b16ce9ae44b94e936fe964e2a29868b22d355701dae7",
+        "DiffID": "sha256:c86beb98ade68fe26c34530452d36cc5f19d4c7e1343ef891b1fc5b0dd77a8d9"
+      },
+      {
+        "Size": 2560,
+        "Digest": "sha256:c620579bd68bbb8c5cf4f9ab92c4260e5229e98723df96039353c41fce4b5baf",
+        "DiffID": "sha256:ec4641e72b9f6420e7f180efdb6c7b098ceef98ff7700198f3d1c8f6eeb7b594"
+      },
+      {
+        "Size": 30237184,
+        "Digest": "sha256:82240ce9e1185c3039d2e16e3e0ee36d7047d3a1ba642789a29b196109f3114c",
+        "DiffID": "sha256:0c4fe85676082548b2e9f9eaafaf28ad750adfdf6554f1ae3921a054d88bb8f3"
+      },
+      {
+        "Size": 1536,
+        "Digest": "sha256:ba92b963fe6dbb3a5b729b495991ba90e0b0ff0a261063388a3d76821268dd78",
+        "DiffID": "sha256:c34cf486df16ba9bbb0e0ff2e7ef384b550eb83b371c2b63d4d32fe44424c5ea"
+      },
+      {
+        "Size": 8435712,
+        "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+        "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+      }
+    ]
+  },
+  "Results": [
+    {
+      "Target": "/var/folders/g7/p106cjqd2n533s120k9_sl800000gn/T/tmp.levrwHVRd8/dresstrack-api.tar (ubuntu 24.04)",
+      "Class": "os-pkgs",
+      "Type": "ubuntu",
+      "Packages": [
+        {
+          "ID": "base-files@13ubuntu10.5",
+          "Name": "base-files",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/base-files@13ubuntu10.5?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "52148cd423e01ea2"
+          },
+          "Version": "13ubuntu10.5",
+          "Arch": "arm64",
+          "SrcName": "base-files",
+          "SrcVersion": "13ubuntu10.5",
+          "Licenses": [
+            "GPL-2.0-or-later"
+          ],
+          "Maintainer": "Ubuntu Developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "libc6@2.39-0ubuntu8.13"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "ca-certificates@20261130ubuntu0.24.04.1",
+          "Name": "ca-certificates",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/ca-certificates@20261130ubuntu0.24.04.1?arch=all\u0026distro=ubuntu-24.04",
+            "UID": "b427593c93fdaf41"
+          },
+          "Version": "20261130ubuntu0.24.04.1",
+          "Arch": "all",
+          "SrcName": "ca-certificates",
+          "SrcVersion": "20261130ubuntu0.24.04.1",
+          "Licenses": [
+            "GPL-2.0-or-later",
+            "GPL-2.0-only",
+            "MPL-2.0"
+          ],
+          "Maintainer": "Ubuntu Developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "openssl@3.0.13-0ubuntu3.18"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "Name": "gcc-14-base",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "Version": "14.2.0",
+          "Release": "4ubuntu2~24.04.2",
+          "Arch": "arm64",
+          "SrcName": "gcc-14",
+          "SrcVersion": "14.2.0",
+          "SrcRelease": "4ubuntu2~24.04.2",
+          "Licenses": [
+            "GPL-2.0-or-later",
+            "GPL-3.0-only",
+            "GFDL-1.2-only",
+            "Artistic-2.0",
+            "LGPL-2.0-or-later"
+          ],
+          "Maintainer": "Ubuntu Core developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "libc6@2.39-0ubuntu8.13",
+          "Name": "libc6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.13?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "541209f76f7bf15e"
+          },
+          "Version": "2.39",
+          "Release": "0ubuntu8.13",
+          "Arch": "arm64",
+          "SrcName": "glibc",
+          "SrcVersion": "2.39",
+          "SrcRelease": "0ubuntu8.13",
+          "Licenses": [
+            "LGPL-2.1-only",
+            "GPL-2.0-only",
+            "GFDL-1.3-only"
+          ],
+          "Maintainer": "Ubuntu Developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "libgcc-s1@14.2.0-4ubuntu2~24.04.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "Name": "libgcc-s1",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "Version": "14.2.0",
+          "Release": "4ubuntu2~24.04.2",
+          "Arch": "arm64",
+          "SrcName": "gcc-14",
+          "SrcVersion": "14.2.0",
+          "SrcRelease": "4ubuntu2~24.04.2",
+          "Maintainer": "Ubuntu Core developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+            "libc6@2.39-0ubuntu8.13"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "libssl3t64@3.0.13-0ubuntu3.18",
+          "Name": "libssl3t64",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "e915337ff55f7a60"
+          },
+          "Version": "3.0.13",
+          "Release": "0ubuntu3.18",
+          "Arch": "arm64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.0.13",
+          "SrcRelease": "0ubuntu3.18",
+          "Licenses": [
+            "Apache-2.0",
+            "Artistic-2.0",
+            "GPL-1.0-or-later",
+            "GPL-1.0-only"
+          ],
+          "Maintainer": "Ubuntu Developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "libc6@2.39-0ubuntu8.13"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "Name": "libstdc++6",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "Version": "14.2.0",
+          "Release": "4ubuntu2~24.04.2",
+          "Arch": "arm64",
+          "SrcName": "gcc-14",
+          "SrcVersion": "14.2.0",
+          "SrcRelease": "4ubuntu2~24.04.2",
+          "Maintainer": "Ubuntu Core developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+            "libc6@2.39-0ubuntu8.13",
+            "libgcc-s1@14.2.0-4ubuntu2~24.04.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        },
+        {
+          "ID": "openssl@3.0.13-0ubuntu3.18",
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "a4e0661e36bc4889"
+          },
+          "Version": "3.0.13",
+          "Release": "0ubuntu3.18",
+          "Arch": "arm64",
+          "SrcName": "openssl",
+          "SrcVersion": "3.0.13",
+          "SrcRelease": "0ubuntu3.18",
+          "Maintainer": "Ubuntu Developers \u003cubuntu-devel-discuss@lists.ubuntu.com\u003e",
+          "Repository": {
+            "Class": "official"
+          },
+          "DependsOn": [
+            "libc6@2.39-0ubuntu8.13",
+            "libssl3t64@3.0.13-0ubuntu3.18"
+          ],
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "AnalyzedBy": "dpkg"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-114690",
+          "PkgID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "gcc-14-base",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114690",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:c79d62ed44ad89811d64cb398989237508b6b9427723f543f7da170ebcdd3c5f",
+          "Title": "gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std",
+          "Description": "A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 6.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114690",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114690.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114690",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114690"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.047Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.3Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114691",
+          "PkgID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "gcc-14-base",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114691",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:fb2eeb375c1e0f21da1e2fb13091a91a294a9a26eba0d3b86782fedda93638d1",
+          "Title": "gcc: Integer wrap in `std",
+          "Description": "A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector\u003cbool\u003e) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114691",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114691.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114691",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114691"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.257Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.69Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115455",
+          "PkgID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "gcc-14-base",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115455",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:508825e1adbf2ef5f58d70dfee0cb240cf069d64960e6a3615f217d85050f0da",
+          "Title": "gcc: Stack overflow in std::bitset on libstdc++",
+          "Description": "A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V3Score": 6.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:94989",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115455",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562933",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98534",
+            "https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219",
+            "https://linux.oracle.com/cve/CVE-2026-115455.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115455",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115455"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.463Z",
+          "LastModifiedDate": "2026-12-10T07:17:59.09Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115456",
+          "PkgID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "gcc-14-base",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115456",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:a8b296b916911677a9b4dacb882f451805282668dfd84985eb8a6498d0634577",
+          "Title": "gcc: Out-of-bounds read in std::from_chars",
+          "Description": "A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 1,
+            "oracle-oval": 2,
+            "redhat": 1,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115456",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-115456.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115456",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115456"
+          ],
+          "PublishedDate": "2026-10-30T09:17:14.413Z",
+          "LastModifiedDate": "2026-12-10T10:17:25.877Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-125709",
+          "PkgID": "gcc-14-base@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "gcc-14-base",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/gcc-14-base@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "1fae828e5e0bb2d1"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-125709",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:828b9d0a506ce5eacac51a61f47d71e8191eec5ae2c8d5926fe254f9bfe6de2a",
+          "Title": "libstdc++: overflow leaves streambuf in inconsistent state on I/O error.",
+          "Description": "A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L",
+              "V3Score": 4.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100125",
+            "https://access.redhat.com/security/cve/CVE-2026-125709",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2569390",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-125709",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125709"
+          ],
+          "PublishedDate": "2026-11-10T12:17:18.407Z",
+          "LastModifiedDate": "2026-12-08T13:19:00.403Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-121757",
+          "PkgID": "libc6@2.39-0ubuntu8.13",
+          "PkgName": "libc6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.13?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "541209f76f7bf15e"
+          },
+          "InstalledVersion": "2.39-0ubuntu8.13",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-121757",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:a71f3a040d09b023e2efbf2f32d1e0828cb30ec33e4e8c168a9d73fa37550731",
+          "Title": "glibc: glibc: Denial of Service via out-of-bounds read in CP949 character conversion",
+          "Description": "Converting crafted CP949 input to UTF-8 character encoding and ignoring invalid characters, in the GNU C Library version 2.1 or later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen the CP949 decoder encounters an invalid input byte sequence like '\\xa2\\xe8' it ends up advancing the pointer tracking the read buffer position twice.  If //IGNORE is set on the destination encoding and this sequence is at the end of the input buffer, the decoder may then end up reading past the bounds of the input buffer.  To exploit this, the target iconv function needs to set //IGNORE on the destination of the conversion and the input and encoding needs to be attacker controlled.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-126"
+          ],
+          "VendorSeverity": {
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-121757",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-121757",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35016",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0029",
+            "https://www.cve.org/CVERecord?id=CVE-2026-121757",
+            "https://www.openwall.com/lists/oss-security/2026/11/17/32"
+          ],
+          "PublishedDate": "2026-11-17T23:17:45.723Z",
+          "LastModifiedDate": "2026-12-03T22:17:28.08Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-145112",
+          "PkgID": "libc6@2.39-0ubuntu8.13",
+          "PkgName": "libc6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libc6@2.39-0ubuntu8.13?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "541209f76f7bf15e"
+          },
+          "InstalledVersion": "2.39-0ubuntu8.13",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:5fde6a6cc4e22ffc0184d326299205ff9a40ddc7e8888987f1382f180a0daef2",
+          "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+          "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-415"
+          ],
+          "VendorSeverity": {
+            "ubuntu": 2
+          },
+          "References": [
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+          ],
+          "PublishedDate": "2026-12-08T22:19:36.383Z",
+          "LastModifiedDate": "2026-12-11T18:23:59.657Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114690",
+          "PkgID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libgcc-s1",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114690",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:5b0acaf714dbf077e223d117d7554784a383b7bf549508db857c906422cc63ed",
+          "Title": "gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std",
+          "Description": "A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 6.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114690",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114690.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114690",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114690"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.047Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.3Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114691",
+          "PkgID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libgcc-s1",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114691",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:2fd6cc65e168c768cdb6772b69dfa79745d40185dec6f6ffe8a893e14d2eeb37",
+          "Title": "gcc: Integer wrap in `std",
+          "Description": "A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector\u003cbool\u003e) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114691",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114691.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114691",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114691"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.257Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.69Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115455",
+          "PkgID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libgcc-s1",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115455",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:ea996be71cb7ade67e20518ad1489ad643ea324477038b88fc70bcc7eedb5925",
+          "Title": "gcc: Stack overflow in std::bitset on libstdc++",
+          "Description": "A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V3Score": 6.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:94989",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115455",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562933",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98534",
+            "https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219",
+            "https://linux.oracle.com/cve/CVE-2026-115455.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115455",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115455"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.463Z",
+          "LastModifiedDate": "2026-12-10T07:17:59.09Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115456",
+          "PkgID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libgcc-s1",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115456",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:71b1b7656e794b8e8211294f831590ba619c789a61083c969c271119c924e6ee",
+          "Title": "gcc: Out-of-bounds read in std::from_chars",
+          "Description": "A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 1,
+            "oracle-oval": 2,
+            "redhat": 1,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115456",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-115456.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115456",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115456"
+          ],
+          "PublishedDate": "2026-10-30T09:17:14.413Z",
+          "LastModifiedDate": "2026-12-10T10:17:25.877Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-125709",
+          "PkgID": "libgcc-s1@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libgcc-s1",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libgcc-s1@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "8b5a00f71232651e"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-125709",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:ad310d2980b5f5c21ed5386d5910a6579f9634a4aef79ded9995a7dd89d99b94",
+          "Title": "libstdc++: overflow leaves streambuf in inconsistent state on I/O error.",
+          "Description": "A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L",
+              "V3Score": 4.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100125",
+            "https://access.redhat.com/security/cve/CVE-2026-125709",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2569390",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-125709",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125709"
+          ],
+          "PublishedDate": "2026-11-10T12:17:18.407Z",
+          "LastModifiedDate": "2026-12-08T13:19:00.403Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-120666",
+          "PkgID": "libssl3t64@3.0.13-0ubuntu3.18",
+          "PkgName": "libssl3t64",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "e915337ff55f7a60"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-120666",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:70fd1302d55c2a930f90c984a4be3f99efb42eeb3dc739bddf7c2b69960804e7",
+          "Title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV",
+          "Description": "Issue summary: An application that passes additional authenticated data to\nEVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using\nAES-SIV may have that data excluded from authentication, while the call still\nreports success.\n\nImpact summary: Data an application intended to authenticate within a message\nis silently left unauthenticated. An attacker can forge the AAD in messages\nsent or received by such an application.\n\nCWE: CWE-345: Insufficient Verification of Data Authenticity\n\nDescription: AES-SIV in the default provider is an AEAD mode, and\nEVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece\nof additional authenticated data (AAD) into the S2V state before the tag is\ncomputed. When an application supplies AAD after the plaintext,\naes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already\nbeen computed and that state is never read again. The call returns success and\nleaves nothing on the error queue.\n\nOnly applications that use AES-SIV through the default provider and pass AAD\nin that order are exposed. The usual sequence, setting the tag and supplying\nAAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS\nimplementations do not use AES-SIV this way. Other AEAD ciphers either reject\nlate AAD or authenticate it.\n\nA signer that supplies AAD after the plaintext produces a tag covering only\nthe AAD sent before it, so an attacker can drop the later AAD and the message\nstill verifies. The severity is Low because the flaw depends on an unusual\ncall order chosen by the application.\n\nFIPS impact: no\nThe AES-SIV algorithms are not FIPS validated.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-345"
+          ],
+          "VendorSeverity": {
+            "redhat": 1,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-120666",
+            "https://github.com/advisories/GHSA-jmxr-64pp-4vfg",
+            "https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070",
+            "https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6",
+            "https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-120666",
+            "https://openssl-library.org/news/secadv/20261201.txt",
+            "https://www.cve.org/CVERecord?id=CVE-2026-120666"
+          ],
+          "PublishedDate": "2026-12-01T17:17:20.363Z",
+          "LastModifiedDate": "2026-12-07T19:17:30Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-121481",
+          "PkgID": "libssl3t64@3.0.13-0ubuntu3.18",
+          "PkgName": "libssl3t64",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "e915337ff55f7a60"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-121481",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:2364c39a89ef1d78801ae70bf6df40124d1be8679ba052bacd2055cdaf1ff346",
+          "Title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()",
+          "Description": "Issue summary: Calling EVP_EncodeBlock() with an input length close to INT_MAX\nmay overflow the calculation of the encoded output size and write past the end\nof the caller-supplied output buffer.\n\nImpact summary: No path by which an attacker can trigger this has been\nidentified. An application that passes an input length near INT_MAX to\nEVP_EncodeBlock() could suffer a heap buffer overflow, crashing or corrupting\nits own memory, but it must itself supply such a length.\n\nCWE: CWE-190: Integer Overflow or Wraparound\n\nDescription: EVP_EncodeBlock() base64-encodes a buffer of a caller-supplied\nlength into an output buffer that the caller allocates. The caller is expected\nto reserve 4*((len+2)/3)+1 bytes. For input lengths close to INT_MAX, the\narithmetic that computes the encoded length overflows a signed integer, so the\nfunction writes more data than the documented output size. The result is a\nheap buffer overflow in the calling process.\n\nReaching this requires an application to pass an input length near INT_MAX to\nEVP_EncodeBlock(). OpenSSL's TLS, QUIC and CMS implementations never encode\nbuffers of that size, and the command line tools cannot practically be made to\ndo so: the limits on reading a proxy password from a file and on bignum sizes\nprevent it. An application that accepts an attacker-controlled length and\nforwards it to EVP_EncodeBlock() without its own bound check is exposed.\n\nThe severity is Low because no attacker-controlled path to the overflow is\nknown. The caller must already hold a buffer of about two gigabytes before the\ndefect can be reached.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "redhat": 1,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/11/24/18",
+            "http://www.openwall.com/lists/oss-security/2026/11/25/3",
+            "https://access.redhat.com/security/cve/CVE-2026-121481",
+            "https://github.com/openssl/openssl/pull/33652",
+            "https://news.ycombinator.com/item?id=50569226",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
+            "https://www.cve.org/CVERecord?id=CVE-2026-121481"
+          ],
+          "PublishedDate": "2026-11-18T12:17:04.313Z",
+          "LastModifiedDate": "2026-11-25T20:18:31.757Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-95690",
+          "PkgID": "libssl3t64@3.0.13-0ubuntu3.18",
+          "PkgName": "libssl3t64",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "e915337ff55f7a60"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-95690",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:7e01f8a5f4b8384036a0f771e18630f5355fd4206f53d3ae65107d802913defa",
+          "Title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments",
+          "Description": "Issue summary: Receiving crafted out-of-sequence DTLS handshake fragments may\ncause OpenSSL to allocate a full message-length reassembly buffer for each\nbuffered message, so a small amount of wire data consumes a large amount of\nmemory.\n\nImpact summary: A remote attacker can send a few small crafted DTLS handshake\nfragments to make a DTLS server or client allocate well over a megabyte of\nmemory per connection, which may lead to memory exhaustion and Denial of\nService if many connections are made.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: DTLS handshake messages can arrive out of order and fragmented,\nso OpenSSL buffers fragments of up to ten out-of-sequence messages until\nreassembly is possible. When the first fragment of a new message arrives,\nOpenSSL allocates a buffer sized to the full message length declared in the\nfragment header, plus a reassembly bitmap, instead of storing only the bytes\nactually received. The declared length is capped by the maximum certificate\nlist size, 128KB by default, and that cap applies to every handshake message\ntype rather than only to Certificate messages.\n\nOnly DTLS endpoints reach this code. TLS, QUIC and applications that do not\nuse DTLS are unaffected. An attacker sends fragments that declare a large\nmessage length but carry almost no data, using up to ten distinct message\nsequence numbers.\n\nA single connection can then hold roughly 1.4MB of buffers from about 156\nbytes on the wire. Because the number of buffered messages is capped, memory\nexhaustion requires many connections or many peers, which is why the severity\nis Low.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-770",
+            "CWE-400"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "julia": 2,
+            "oracle-oval": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-95690",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
+            "https://github.com/openssl/openssl/pull/33620",
+            "https://github.com/openssl/openssl/pull/33620%20%28master%2C%204.1%20branch%29",
+            "https://github.com/openssl/openssl/pull/33729",
+            "https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-95690.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
+            "https://www.cve.org/CVERecord?id=CVE-2026-95690"
+          ],
+          "PublishedDate": "2026-11-18T12:17:24.037Z",
+          "LastModifiedDate": "2026-11-20T12:18:25.127Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114690",
+          "PkgID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libstdc++6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114690",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:d093fe5901f9ea80a651c50ff411ec5e52eadf57863217826961ea1739656e9f",
+          "Title": "gcc: Confirmed out-of-bounds read/write in libstdc++ parallel `std",
+          "Description": "A flaw was found in GCC. An out-of-bounds memory access vulnerability exists in the libstdc++ parallel search implementation due to an undersized internal buffer. A local attacker can exploit this flaw by providing crafted search data to an application compiled with parallel mode, causing the process to crash and leading to a Denial of Service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 6.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114690",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114690.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114690",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114690"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.047Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.3Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-114691",
+          "PkgID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libstdc++6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-114691",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:d117002c0508c9d174edd5ce91e391087cbabc9f246479328a4a574b931ce7e6",
+          "Title": "gcc: Integer wrap in `std",
+          "Description": "A flaw was found in the libstdc++ component of GCC. An attacker who can provide an excessively large element count to a boolean vector (std::vector\u003cbool\u003e) constructor can trigger an integer wrap during internal memory calculations. This issue leaves the container in an inconsistent state, leading to out-of-bounds memory access and resulting in an application crash or a Denial of Service (DoS) during subsequent operations.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "V3Score": 5.9
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98115",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-114691",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-114691.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-114691",
+            "https://www.cve.org/CVERecord?id=CVE-2026-114691"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.257Z",
+          "LastModifiedDate": "2026-12-10T07:17:58.69Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115455",
+          "PkgID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libstdc++6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115455",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:025091797ee7c7a9873f7aa1e8145f06b3378f563db64d0a5839fc5bbc2f8eb8",
+          "Title": "gcc: Stack overflow in std::bitset on libstdc++",
+          "Description": "A flaw was found in GCC libstdc++. When an application extracts data into a bitset from a wide-character stream, internal stack memory allocation fails to properly account for character size and alignment. An attacker capable of supplying crafted input to an affected application could trigger a stack-based buffer overflow leading denial of service (DoS).",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 2,
+            "oracle-oval": 2,
+            "redhat": 2,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H",
+              "V3Score": 6.5
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:111862",
+            "https://access.redhat.com/errata/RHSA-2026:94989",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115455",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2562933",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115455",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98534",
+            "https://gcc.gnu.org/cgit/gcc/commit/?id=5d419c69ce2e6b86d7da75f18736904885674219",
+            "https://linux.oracle.com/cve/CVE-2026-115455.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115455",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115455"
+          ],
+          "PublishedDate": "2026-10-30T08:16:55.463Z",
+          "LastModifiedDate": "2026-12-10T07:17:59.09Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-115456",
+          "PkgID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libstdc++6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-115456",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:8d554fe32fc1229ae81b1ce189b46d51920d3bce377b2db359c7dbaf5ef53347",
+          "Title": "gcc: Out-of-bounds read in std::from_chars",
+          "Description": "A flaw was found in gcc. An attacker could cause a Denial of Service (DoS) by passing a string that is not null-terminated to the std::from_chars() function in the libstdc++ library. This issue triggers an out-of-bounds read beyond the allocated buffer, potentially leading to invalid data parsing or an application crash.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "VendorSeverity": {
+            "alma": 2,
+            "azure": 1,
+            "oracle-oval": 2,
+            "redhat": 1,
+            "rocky": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:102947",
+            "https://access.redhat.com/errata/RHSA-2026:104803",
+            "https://access.redhat.com/errata/RHSA-2026:111088",
+            "https://access.redhat.com/errata/RHSA-2026:95581",
+            "https://access.redhat.com/errata/RHSA-2026:95981",
+            "https://access.redhat.com/errata/RHSA-2026:98524",
+            "https://access.redhat.com/errata/RHSA-2026:98526",
+            "https://access.redhat.com/errata/RHSA-2026:98534",
+            "https://access.redhat.com/errata/RHSA-2026:98633",
+            "https://access.redhat.com/errata/RHSA-2026:98640",
+            "https://access.redhat.com/errata/RHSA-2026:98648",
+            "https://access.redhat.com/errata/RHSA-2026:99632",
+            "https://access.redhat.com/security/cve/CVE-2026-115456",
+            "https://bugzilla.redhat.com/2478508",
+            "https://bugzilla.redhat.com/2478652",
+            "https://bugzilla.redhat.com/2562933",
+            "https://bugzilla.redhat.com/2563044",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478508",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2478652",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2563044",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115456",
+            "https://errata.almalinux.org/9/ALSA-2026-98534.html",
+            "https://errata.rockylinux.org/RLSA-2026:98524",
+            "https://linux.oracle.com/cve/CVE-2026-115456.html",
+            "https://linux.oracle.com/errata/ELSA-2026-99632.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-115456",
+            "https://www.cve.org/CVERecord?id=CVE-2026-115456"
+          ],
+          "PublishedDate": "2026-10-30T09:17:14.413Z",
+          "LastModifiedDate": "2026-12-10T10:17:25.877Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-125709",
+          "PkgID": "libstdc++6@14.2.0-4ubuntu2~24.04.2",
+          "PkgName": "libstdc++6",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/libstdc%2B%2B6@14.2.0-4ubuntu2~24.04.2?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "3199ede7c4ad1c69"
+          },
+          "InstalledVersion": "14.2.0-4ubuntu2~24.04.2",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-125709",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:8b959eac53af1a10a9a3ddb89d9681c99608002167f579116fd555ec8d1ffa9d",
+          "Title": "libstdc++: overflow leaves streambuf in inconsistent state on I/O error.",
+          "Description": "A flaw was found in libstdc++. When a byte-by-byte write operation fails during file stream processing, the library may still append data into the internal memory buffer. An attacker capable of inducing repeated write failures in an affected service can trigger a buffer overflow, potentially resulting in a Denial of Service (DoS) or memory corruption.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "VendorSeverity": {
+            "redhat": 2,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:L",
+              "V3Score": 4.2
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:100125",
+            "https://access.redhat.com/security/cve/CVE-2026-125709",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2569390",
+            "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-125709",
+            "https://www.cve.org/CVERecord?id=CVE-2026-125709"
+          ],
+          "PublishedDate": "2026-11-10T12:17:18.407Z",
+          "LastModifiedDate": "2026-12-08T13:19:00.403Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-120666",
+          "PkgID": "openssl@3.0.13-0ubuntu3.18",
+          "PkgName": "openssl",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "a4e0661e36bc4889"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-120666",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:8ac6ab6d03db3bbc999032169cc2e5b25032bcb01fbf5377829a4dcd732e185c",
+          "Title": "openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV",
+          "Description": "Issue summary: An application that passes additional authenticated data to\nEVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using\nAES-SIV may have that data excluded from authentication, while the call still\nreports success.\n\nImpact summary: Data an application intended to authenticate within a message\nis silently left unauthenticated. An attacker can forge the AAD in messages\nsent or received by such an application.\n\nCWE: CWE-345: Insufficient Verification of Data Authenticity\n\nDescription: AES-SIV in the default provider is an AEAD mode, and\nEVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece\nof additional authenticated data (AAD) into the S2V state before the tag is\ncomputed. When an application supplies AAD after the plaintext,\naes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already\nbeen computed and that state is never read again. The call returns success and\nleaves nothing on the error queue.\n\nOnly applications that use AES-SIV through the default provider and pass AAD\nin that order are exposed. The usual sequence, setting the tag and supplying\nAAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS\nimplementations do not use AES-SIV this way. Other AEAD ciphers either reject\nlate AAD or authenticate it.\n\nA signer that supplies AAD after the plaintext produces a tag covering only\nthe AAD sent before it, so an attacker can drop the later AAD and the message\nstill verifies. The severity is Low because the flaw depends on an unusual\ncall order chosen by the application.\n\nFIPS impact: no\nThe AES-SIV algorithms are not FIPS validated.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-345"
+          ],
+          "VendorSeverity": {
+            "redhat": 1,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-120666",
+            "https://github.com/advisories/GHSA-jmxr-64pp-4vfg",
+            "https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070",
+            "https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6",
+            "https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-120666",
+            "https://openssl-library.org/news/secadv/20261201.txt",
+            "https://www.cve.org/CVERecord?id=CVE-2026-120666"
+          ],
+          "PublishedDate": "2026-12-01T17:17:20.363Z",
+          "LastModifiedDate": "2026-12-07T19:17:30Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-121481",
+          "PkgID": "openssl@3.0.13-0ubuntu3.18",
+          "PkgName": "openssl",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "a4e0661e36bc4889"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-121481",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:3a1878779aa479515414bc5278060ecd7f2d3dad6f89e3a4d16180992482ece3",
+          "Title": "openssl: openssl: Out-of-bounds write via integer overflow in EVP_EncodeBlock()",
+          "Description": "Issue summary: Calling EVP_EncodeBlock() with an input length close to INT_MAX\nmay overflow the calculation of the encoded output size and write past the end\nof the caller-supplied output buffer.\n\nImpact summary: No path by which an attacker can trigger this has been\nidentified. An application that passes an input length near INT_MAX to\nEVP_EncodeBlock() could suffer a heap buffer overflow, crashing or corrupting\nits own memory, but it must itself supply such a length.\n\nCWE: CWE-190: Integer Overflow or Wraparound\n\nDescription: EVP_EncodeBlock() base64-encodes a buffer of a caller-supplied\nlength into an output buffer that the caller allocates. The caller is expected\nto reserve 4*((len+2)/3)+1 bytes. For input lengths close to INT_MAX, the\narithmetic that computes the encoded length overflows a signed integer, so the\nfunction writes more data than the documented output size. The result is a\nheap buffer overflow in the calling process.\n\nReaching this requires an application to pass an input length near INT_MAX to\nEVP_EncodeBlock(). OpenSSL's TLS, QUIC and CMS implementations never encode\nbuffers of that size, and the command line tools cannot practically be made to\ndo so: the limits on reading a proxy password from a file and on bignum sizes\nprevent it. An application that accepts an attacker-controlled length and\nforwards it to EVP_EncodeBlock() without its own bound check is exposed.\n\nThe severity is Low because no attacker-controlled path to the overflow is\nknown. The caller must already hold a buffer of about two gigabytes before the\ndefect can be reached.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "redhat": 1,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 3.7
+            }
+          },
+          "References": [
+            "http://www.openwall.com/lists/oss-security/2026/11/24/18",
+            "http://www.openwall.com/lists/oss-security/2026/11/25/3",
+            "https://access.redhat.com/security/cve/CVE-2026-121481",
+            "https://github.com/openssl/openssl/pull/33652",
+            "https://news.ycombinator.com/item?id=50569226",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
+            "https://www.cve.org/CVERecord?id=CVE-2026-121481"
+          ],
+          "PublishedDate": "2026-11-18T12:17:04.313Z",
+          "LastModifiedDate": "2026-11-25T20:18:31.757Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-95690",
+          "PkgID": "openssl@3.0.13-0ubuntu3.18",
+          "PkgName": "openssl",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.18?arch=arm64\u0026distro=ubuntu-24.04",
+            "UID": "a4e0661e36bc4889"
+          },
+          "InstalledVersion": "3.0.13-0ubuntu3.18",
+          "Status": "affected",
+          "Layer": {
+            "Digest": "sha256:4dbec96b12596a15159b7e6a24eb39d8a280608963a0a3d5d0f90e691d8761e8",
+            "DiffID": "sha256:b3adb5566da01ccef2333f1761906db4516afc65470e1605b9bc98e17616a335"
+          },
+          "SeveritySource": "ubuntu",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-95690",
+          "DataSource": {
+            "ID": "ubuntu",
+            "Name": "Ubuntu CVE Tracker",
+            "URL": "https://git.launchpad.net/ubuntu-cve-tracker"
+          },
+          "Fingerprint": "sha256:ada17fb57726d40ebaec78a678340bc797d27503b9a62508410ec4408d5ddd73",
+          "Title": "openssl: openssl: Denial of service via crafted out-of-sequence DTLS handshake fragments",
+          "Description": "Issue summary: Receiving crafted out-of-sequence DTLS handshake fragments may\ncause OpenSSL to allocate a full message-length reassembly buffer for each\nbuffered message, so a small amount of wire data consumes a large amount of\nmemory.\n\nImpact summary: A remote attacker can send a few small crafted DTLS handshake\nfragments to make a DTLS server or client allocate well over a megabyte of\nmemory per connection, which may lead to memory exhaustion and Denial of\nService if many connections are made.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: DTLS handshake messages can arrive out of order and fragmented,\nso OpenSSL buffers fragments of up to ten out-of-sequence messages until\nreassembly is possible. When the first fragment of a new message arrives,\nOpenSSL allocates a buffer sized to the full message length declared in the\nfragment header, plus a reassembly bitmap, instead of storing only the bytes\nactually received. The declared length is capped by the maximum certificate\nlist size, 128KB by default, and that cap applies to every handshake message\ntype rather than only to Certificate messages.\n\nOnly DTLS endpoints reach this code. TLS, QUIC and applications that do not\nuse DTLS are unaffected. An attacker sends fragments that declare a large\nmessage length but carry almost no data, using up to ten distinct message\nsequence numbers.\n\nA single connection can then hold roughly 1.4MB of buffers from about 156\nbytes on the wire. Because the number of buffered messages is capped, memory\nexhaustion requires many connections or many peers, which is why the severity\nis Low.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-770",
+            "CWE-400"
+          ],
+          "VendorSeverity": {
+            "alma": 3,
+            "julia": 2,
+            "oracle-oval": 3,
+            "redhat": 2,
+            "rocky": 3,
+            "ubuntu": 2
+          },
+          "CVSS": {
+            "julia": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "V3Score": 5.3
+            }
+          },
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:111466",
+            "https://access.redhat.com/security/cve/CVE-2026-95690",
+            "https://bugzilla.redhat.com/2570341",
+            "https://bugzilla.redhat.com/2570545",
+            "https://bugzilla.redhat.com/2570663",
+            "https://bugzilla.redhat.com/2570988",
+            "https://bugzilla.redhat.com/2571133",
+            "https://bugzilla.redhat.com/2574243",
+            "https://bugzilla.redhat.com/2574244",
+            "https://bugzilla.redhat.com/2574245",
+            "https://bugzilla.redhat.com/2575874",
+            "https://bugzilla.redhat.com/2576155",
+            "https://bugzilla.redhat.com/2576156",
+            "https://bugzilla.redhat.com/2577810",
+            "https://bugzilla.redhat.com/2583159",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570341",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570545",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570663",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2570988",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2571133",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574243",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574244",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2574245",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2575874",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576155",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2576156",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2577810",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2583159",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107493",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107494",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107496",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-121482",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-124709",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-35190",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84785",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84786",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88822",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-88823",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
+            "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+            "https://errata.rockylinux.org/RLSA-2026:111466",
+            "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
+            "https://github.com/openssl/openssl/pull/33620",
+            "https://github.com/openssl/openssl/pull/33620%20%28master%2C%204.1%20branch%29",
+            "https://github.com/openssl/openssl/pull/33729",
+            "https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29",
+            "https://issues.redhat.com/browse/RHEL-289840",
+            "https://linux.oracle.com/cve/CVE-2026-95690.html",
+            "https://linux.oracle.com/errata/ELSA-2026-111468.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
+            "https://www.cve.org/CVERecord?id=CVE-2026-95690"
+          ],
+          "PublishedDate": "2026-11-18T12:17:24.037Z",
+          "LastModifiedDate": "2026-11-20T12:18:25.127Z"
+        }
+      ]
+    },
+    {
+      "Target": "app/DressTrack.Api.deps.json",
+      "Class": "lang-pkgs",
+      "Type": "dotnet-core",
+      "Packages": [
+        {
+          "ID": "DressTrack.Api/1.0.0",
+          "Name": "DressTrack.Api",
+          "Identifier": {
+            "PURL": "pkg:nuget/DressTrack.Api@1.0.0",
+            "UID": "967edcba995c9c92"
+          },
+          "Version": "1.0.0",
+          "Relationship": "root",
+          "DependsOn": [
+            "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.16",
+            "Microsoft.Bcl.Cryptography/10.0.16",
+            "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16",
+            "Npgsql.EntityFrameworkCore.PostgreSQL/10.0.4"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 181,
+              "EndLine": 185
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.16",
+          "Name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.16",
+            "UID": "b14ac9e5f0f9821f"
+          },
+          "Version": "10.0.16",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 186,
+              "EndLine": 192
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.Bcl.Cryptography/10.0.16",
+          "Name": "Microsoft.Bcl.Cryptography",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16",
+            "UID": "35004a13555a73cb"
+          },
+          "Version": "10.0.16",
+          "Relationship": "direct",
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 193,
+              "EndLine": 199
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/10.0.16",
+          "Name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore@10.0.16",
+            "UID": "124f5cb3decae411"
+          },
+          "Version": "10.0.16",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Relational/10.0.16"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 221,
+              "EndLine": 227
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL/10.0.4",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@10.0.4",
+            "UID": "959bbb77980700d2"
+          },
+          "Version": "10.0.4",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Relational/10.0.16",
+            "Microsoft.EntityFrameworkCore/10.0.16",
+            "Npgsql/10.0.4"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 277,
+              "EndLine": 283
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore/10.0.16",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.16",
+            "UID": "634179ead8d7cf30"
+          },
+          "Version": "10.0.16",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions/10.0.16"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 200,
+              "EndLine": 206
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions/10.0.16",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.16",
+            "UID": "f1861a9c166bae22"
+          },
+          "Version": "10.0.16",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 207,
+              "EndLine": 213
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational/10.0.16",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.16",
+            "UID": "9c984eeec34f90c0"
+          },
+          "Version": "10.0.16",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore/10.0.16"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 214,
+              "EndLine": 220
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Abstractions/8.19.2",
+          "Name": "Microsoft.IdentityModel.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2",
+            "UID": "8738523eec60cbe"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 228,
+              "EndLine": 234
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.JsonWebTokens/8.19.2",
+          "Name": "Microsoft.IdentityModel.JsonWebTokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2",
+            "UID": "c2e66b1f90107cb5"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 235,
+              "EndLine": 241
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Logging/8.19.2",
+          "Name": "Microsoft.IdentityModel.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2",
+            "UID": "eee887dbc9689457"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Abstractions/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 242,
+              "EndLine": 248
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols/8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols@8.19.2",
+            "UID": "bbe8305b0658d0e1"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Tokens/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 249,
+              "EndLine": 255
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Protocols.OpenIdConnect/8.19.2",
+          "Name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2",
+            "UID": "617505ea139c9f2f"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.Protocols/8.19.2",
+            "System.IdentityModel.Tokens.Jwt/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 256,
+              "EndLine": 262
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Microsoft.IdentityModel.Tokens/8.19.2",
+          "Name": "Microsoft.IdentityModel.Tokens",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2",
+            "UID": "d42f9fc14a8b7812"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Bcl.Cryptography/10.0.16",
+            "Microsoft.IdentityModel.Logging/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 263,
+              "EndLine": 269
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "Npgsql/10.0.4",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@10.0.4",
+            "UID": "63a686839c3d6ffb"
+          },
+          "Version": "10.0.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 270,
+              "EndLine": 276
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        },
+        {
+          "ID": "System.IdentityModel.Tokens.Jwt/8.19.2",
+          "Name": "System.IdentityModel.Tokens.Jwt",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2",
+            "UID": "560c998d6062f896"
+          },
+          "Version": "8.19.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.IdentityModel.JsonWebTokens/8.19.2",
+            "Microsoft.IdentityModel.Tokens/8.19.2"
+          ],
+          "Layer": {
+            "Digest": "sha256:02a9b7362b0e22a55bca579d4075533bdacd437a0dba4b393ed2c6fbe80e64e0",
+            "DiffID": "sha256:bd81f78648b8a8b47d260cab5c9d78f7dd007a4ddbbb82a1ab134a3a9713ca0f"
+          },
+          "Locations": [
+            {
+              "StartLine": 284,
+              "EndLine": 290
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        }
+      ]
+    },
+    {
+      "Target": "usr/share/dotnet/shared/Microsoft.AspNetCore.App/10.0.16/Microsoft.AspNetCore.App.deps.json",
+      "Class": "lang-pkgs",
+      "Type": "dotnet-core",
+      "Packages": [
+        {
+          "ID": "Microsoft.AspNetCore.App.Runtime.linux-arm64/10.0.16",
+          "Name": "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.App.Runtime.linux-arm64@10.0.16",
+            "UID": "35d772365ca24faf"
+          },
+          "Version": "10.0.16",
+          "Layer": {
+            "Digest": "sha256:82240ce9e1185c3039d2e16e3e0ee36d7047d3a1ba642789a29b196109f3114c",
+            "DiffID": "sha256:0c4fe85676082548b2e9f9eaafaf28ad750adfdf6554f1ae3921a054d88bb8f3"
+          },
+          "Locations": [
+            {
+              "StartLine": 581,
+              "EndLine": 586
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        }
+      ]
+    },
+    {
+      "Target": "usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.16/Microsoft.NETCore.App.deps.json",
+      "Class": "lang-pkgs",
+      "Type": "dotnet-core",
+      "Packages": [
+        {
+          "ID": "Microsoft.NETCore.App.Runtime.linux-arm64/10.0.16",
+          "Name": "Microsoft.NETCore.App.Runtime.linux-arm64",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NETCore.App.Runtime.linux-arm64@10.0.16",
+            "UID": "aa82cbf3aca91388"
+          },
+          "Version": "10.0.16",
+          "Layer": {
+            "Digest": "sha256:7b7e9fc671ef97e54e16b16ce9ae44b94e936fe964e2a29868b22d355701dae7",
+            "DiffID": "sha256:c86beb98ade68fe26c34530452d36cc5f19d4c7e1343ef891b1fc5b0dd77a8d9"
+          },
+          "Locations": [
+            {
+              "StartLine": 749,
+              "EndLine": 754
+            }
+          ],
+          "AnalyzedBy": "dotnet-core"
+        }
+      ]
+    }
+  ]
+}

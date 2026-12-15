@@ -1,0 +1,19 @@
+commit=7fd6afd7ddd4bb476d80a840f389a8f1799957a7
+container_image=sha256:c503307f53cebfb5231cdd71ba7ddc9cf5ed9c87dff6b1770b2b74c3858aaf58
+container_user=1654
+container_health=healthy
+aspnetcore_environment=ASPNETCORE_ENVIRONMENT=Production
+healthcheck_exit=0
+shell_present=false
+--- GET /health headers
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Date: Tue, 15 Dec 2026 23:12:23 GMT
+Cache-Control: no-store
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: no-cache
+Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+
+--- GET /parcels without token
+401

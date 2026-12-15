@@ -1,0 +1,10 @@
+commit=7fd6afd7ddd4bb476d80a840f389a8f1799957a7
+dirty=false
+image_id=sha256:c503307f53cebfb5231cdd71ba7ddc9cf5ed9c87dff6b1770b2b74c3858aaf58
+image_user=1654
+image_archive_sha256=57b99a05a757349120c17b7d8a60df0678a4ad338ffcb6d1a827d8de244fee20
+trivy=0.77.0
+syft=1.57.2
+gitleaks=8.30.1
+semgrep_image=semgrep/semgrep:1.175.0@sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796
+scanned_at=2026-12-15T23:11:03Z
