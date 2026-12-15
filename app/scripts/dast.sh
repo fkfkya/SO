@@ -62,7 +62,7 @@ cp zap/reports/anon.json zap/reports/anon.md zap/reports/auth.json zap/reports/a
     echo "commit=$(git rev-parse HEAD)"
     echo "dirty=$([[ -n "$(git status --porcelain -- .)" ]] && echo true || echo false)"
     echo "api_image_id=$(docker image inspect --format '{{.Id}}' dresstrack-api:local)"
-    echo "zap_image=$(docker compose config --images | grep zap-stable | head -1)"
+    echo "zap_image=$(grep -m1 -o 'zaproxy/zap-stable[^"]*' docker-compose.yml)"
     echo "own_parcel=DT-000001 foreign_parcel=DT-000002 identity=buyer1"
     echo "scanned_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 } > "$OUTPUT_DIR/run.txt"

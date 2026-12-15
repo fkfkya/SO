@@ -7,7 +7,7 @@ env:
         - 'http://api:8080/(health|auth/login|parcels.*)'
   parameters:
     failOnError: true
-    failOnWarning: false
+    failOnWarning: true
     progressToStdout: true
 jobs:
   - type: openapi
