@@ -44,15 +44,20 @@
 
 ### Состояние CI
 
-CI-прогон [49675983469](https://github.com/fkfkya/SO/actions/runs/49675983469) на commit
-`5e3d55c` (код `app/` идентичен кандидату): `build-test`, `sast` (с самотестом правила
-D-01), `secrets`, `sca`, `container` (сборка образа, Syft SBOM, Trivy image с порогом
-HIGH/CRITICAL, DAST anon/auth, runtime-проверки) — success. Первичные результаты —
-артефакты прогона (`tests-…`, `sast-…`, `secrets-…`, `sca-…`, `container-…`, `image-…`,
-хранение 90 дней; скачивание требует входа в GitHub). Образ в CI собирается заново и
-имеет свой ID (записан в `container-…/image.txt`), поэтому основное свидетельство по
-образу — локальное [`candidate/`](evidence/candidate). Прогон на коммите тега
-запускается автоматически при push.
+- На коде кандидата (`5e3d55c`, `app/` = `7fd6afd`):
+  [49675983469](https://github.com/fkfkya/SO/actions/runs/49675983469) — success.
+- На первом коммите тега `ek3` на remote (`35df61c`, те же
+  `app/src`/`tests`/Dockerfile/compose/zap/semgrep/scripts):
+  [49677324589](https://github.com/fkfkya/SO/actions/runs/49677324589) — success
+  (`build-test`, `sast` с самотестом правила D-01, `secrets`, `sca`, `container`:
+  сборка образа, Syft SBOM, Trivy image с порогом HIGH/CRITICAL, DAST anon/auth,
+  runtime-проверки). Последующие локальные commits только документы/свидетельства;
+  код продукта не менялся (`git diff 7fd6afd..HEAD -- app/src app/tests` пуст).
+
+Первичные результаты CI — артефакты прогона (`tests-…`, `sast-…`, `secrets-…`, `sca-…`,
+`container-…`, `image-…`, хранение 90 дней; скачивание требует входа в GitHub). Образ в CI
+собирается заново и имеет свой ID (в `container-…/image.txt`), поэтому основное
+свидетельство по образу — локальное [`candidate/`](evidence/candidate).
 
 ## Закрытые проблемы и открытый остаток
 

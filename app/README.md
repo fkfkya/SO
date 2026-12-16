@@ -126,9 +126,9 @@ bash scripts/dast.sh ../release/evidence/local/dast
   `semgrep.json`.
 - `dast.sh` поднимает стенд (образ должен быть собран), получает токен `buyer1` и id
   посылок DT-000001 (своя) и DT-000002 (чужая), запускает ZAP 2.17.1 без токена и с токеном
-  во внутренней сети. Область — [`zap/`](zap). **Ожидаемо:** дважды `Automation plan
-  succeeded!`; в отчётах `anon.md`/`auth.md` только «Authentication Request Identified»
-  (Informational). Любое расхождение кодов ответа `requestor` валит план.
+  во внутренней сети. Область — [`zap/scope.md`](zap/scope.md). **Ожидаемо:** дважды
+  `Automation plan succeeded!`; в отчётах `anon.md`/`auth.md` только «Authentication
+  Request Identified» (Informational). Любое расхождение кодов ответа `requestor` валит план.
 - CI повторяет то же на каждый push:
   [`.github/workflows/ek3-verification.yml`](../.github/workflows/ek3-verification.yml).
 

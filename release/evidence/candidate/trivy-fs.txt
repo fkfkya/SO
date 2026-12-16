@@ -1,0 +1,7 @@
+Report Summary
+
+Target | Vulnerabilities
+src/DressTrack.Api/packages.lock.json | 0
+tests/DressTrack.Api.Tests/packages.lock.json | 0
+
+Total vulnerabilities: 0

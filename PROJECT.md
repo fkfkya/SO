@@ -22,7 +22,7 @@
 [индекс свидетельств](release/EVIDENCE_INDEX.md) ·
 [реестр находок](release/FINDINGS.md) ·
 [CI](https://github.com/fkfkya/SO/actions/workflows/ek3-verification.yml) ·
-кандидат — тег `ek3` (код `app/` = commit `7fd6afd`)
+кандидат — тег `ek3` (код продукта = commit `7fd6afd`; см. [индекс](release/EVIDENCE_INDEX.md))
 
 ## 1. Назначение
 
